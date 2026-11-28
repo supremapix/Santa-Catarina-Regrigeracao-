@@ -51,7 +51,7 @@ export const CITIES_DATA: CityLocalSEO[] = [
     ],
     popularLandmarks: ["Beto Carrero World", "Praia da Armação", "Praia Grande", "Capela de São João Batista", "Ponta da Vigia"],
     customSnippet: "Atendimento técnico em domicílio da Santa Catarina Refrigeração em Penha-SC. Atendimento rápido em todos os bairros com peças originais e garantia formal de 90 dias.",
-    longDescription: "Atendimento técnico em domicílio para moradores e estabelecimentos de Penha/SC. Oferecemos suporte rápido em toda a região, cobrindo residências, condomínios fechados, pousadas e o comércio gastronômico do entorno do Parque Beto Carrero World e das praias. Nossos técnicos atendem diariamente por Armação, Praia Grande, Santa Lídia, Gravatá de Penha e Centro com estoque de peças e componentes para solucionar defeitos no mesmo dia sem necessidade de retirar o eletrodoméstico da sua residência.",
+    longDescription: "A Santa Catarina Refrigeração atende geladeiras em residências, condomínios e estabelecimentos de Penha, como pousadas e comércios. Para pedir atendimento em Armação, Praia Grande, Santa Lídia, Gravatá de Penha ou Centro, informe a marca, o modelo, o bairro ou o CEP e descreva o sintoma. A equipe confirma a disponibilidade da visita. A conclusão no local depende da avaliação do equipamento e das peças necessárias.",
     highlights: [
       "Atendimento diário em Penha com agendamento e chegada rápida",
       "Especialistas em conserto de geladeiras de pousadas e casas de temporada",
