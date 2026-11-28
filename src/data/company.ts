@@ -77,3 +77,15 @@ export const COMPANY_INFO = {
     serviceContainerReefer: "/images/services/container-reefer.webp",
   }
 };
+
+export function localServiceWhatsApp(city: string, neighborhood = '') {
+  const message = [
+    'Olá! Preciso de assistência em refrigeração.',
+    `Cidade: ${city}`,
+    `Bairro ou CEP: ${neighborhood}`,
+    'Equipamento, marca e modelo: ',
+    'O que aconteceu: '
+  ].join('\n');
+  const destination = COMPANY_INFO.whatsappUrl.split('?')[0];
+  return `${destination}?text=${encodeURIComponent(message)}`;
+}

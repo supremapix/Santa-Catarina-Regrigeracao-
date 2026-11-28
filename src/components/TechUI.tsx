@@ -205,6 +205,7 @@ interface PageHeroProps {
   title: string;
   subtitle: string;
   breadcrumbs?: { label: string; path: string }[];
+  whatsappHref?: string;
   equipmentType?: 'geladeira' | 'lava-e-seca' | 'cervejeira' | 'camara-fria' | 'generic';
 }
 
@@ -213,7 +214,8 @@ export const PageHero: React.FC<PageHeroProps> = ({
   title,
   subtitle,
   breadcrumbs = [],
-  equipmentType = 'geladeira'
+  equipmentType = 'geladeira',
+  whatsappHref = COMPANY_INFO.whatsappUrl
 }) => {
   return (
     <section className="bg-[#F4F1EA] border-b-2 border-[#12324A] py-8 sm:py-12 bg-paper-grid text-left relative overflow-hidden">
@@ -256,7 +258,7 @@ export const PageHero: React.FC<PageHeroProps> = ({
             <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 pt-2">
               <TechButton
                 variant="whatsapp"
-                href={COMPANY_INFO.whatsappUrl}
+                href={whatsappHref}
                 target="_blank"
                 rel="noopener noreferrer"
                 location="page_hero_whatsapp"

@@ -3,7 +3,7 @@ import React from 'react';
 import { useLocation, Link } from 'react-router-dom';
 import { CITIES_DATA, CityLocalSEO, getNeighborhoodBySlug, normalizeSlug } from '../data/cities';
 import { EnhancedSEO } from '../components/EnhancedSEO';
-import { COMPANY_INFO } from '../data/company';
+import { COMPANY_INFO, localServiceWhatsApp } from '../data/company';
 import { MapPin, Clock, CheckCircle2, MessageCircle, Phone, ShieldCheck, Wrench, AlertCircle } from 'lucide-react';
 import { trackContactClick } from '../utils/analytics';
 import { PageHero, SectionHeader, TechCard, TechButton, TechFAQ } from '../components/TechUI';
@@ -148,7 +148,7 @@ export const CityLocalSeoView: React.FC<CityLocalSeoViewProps> = ({ onOpenBookin
     },
     {
       question: `Atendem no mesmo dia em ${matchedNeighborhood ? `Bairro ${matchedNeighborhood}` : city.name}?`,
-      answer: `Sim, possuímos técnicos itinerantes que realizam atendimentos domiciliares em ${city.name} e municípios vizinhos de segunda a sábado.`
+      answer: `Consulte a agenda para seu endereço em ${city.name}. A disponibilidade da visita é confirmada pela equipe; o prazo do conserto depende da avaliação e das peças necessárias.`
     },
     {
       question: `Qual a garantia do conserto de geladeira?`,
@@ -182,11 +182,12 @@ export const CityLocalSeoView: React.FC<CityLocalSeoViewProps> = ({ onOpenBookin
             { label: city.name, path: canonicalUrl }
           ]}
           equipmentType="geladeira"
+          whatsappHref={localServiceWhatsApp(city.name, matchedNeighborhood)}
         />
 
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-10 space-y-12 text-left">
           
-          <LocalContactCard locality={matchedNeighborhood ? `${matchedNeighborhood}, ${city.name}` : city.name} />
+          <LocalContactCard locality={matchedNeighborhood ? `${matchedNeighborhood}, ${city.name}` : city.name} city={city.name} neighborhood={matchedNeighborhood} />
           {/* Store Address Verification Banner for Navegantes */}
           {isNavegantesPage && (
             <TechCard stamped={true} className="bg-white border-2 border-[#12324A]">
@@ -286,7 +287,7 @@ export const CityLocalSeoView: React.FC<CityLocalSeoViewProps> = ({ onOpenBookin
             <SectionHeader
               step="04 / COBERTURA GEOGRÁFICA"
               title={`Bairros Atendidos em ${city.name}/${city.state}`}
-              subtitle="Nossos técnicos realizam visitas no mesmo dia ou agendadas nos seguintes locais:"
+              subtitle="Consulte a disponibilidade de visita para seu bairro:"
             />
 
             <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-3">
@@ -317,7 +318,7 @@ export const CityLocalSeoView: React.FC<CityLocalSeoViewProps> = ({ onOpenBookin
             <div className="flex flex-col sm:flex-row items-center justify-center gap-3 pt-2">
               <TechButton
                 variant="whatsapp"
-                href={`${COMPANY_INFO.whatsappUrl}%20para%20atendimento%20em%20${encodeURIComponent(city.name)}`}
+                href={localServiceWhatsApp(city.name, matchedNeighborhood)}
                 target="_blank"
                 rel="noopener noreferrer"
                 location={`city_bottom_whatsapp_${city.slug}`}
