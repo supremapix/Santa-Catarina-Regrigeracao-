@@ -2,7 +2,7 @@ import fs from 'fs';
 import path from 'path';
 import { fileURLToPath } from 'url';
 import { CITIES_DATA, getAllNeighborhoods, HIGH_VOLUME_NEIGHBORHOODS } from '../src/data/cities.ts';
-import { COMPANY_INFO } from '../src/data/company.ts';
+import { COMPANY_INFO, localServiceWhatsApp } from '../src/data/company.ts';
 import { PILLAR_SERVICES } from '../src/data/services.ts';
 import { SEARCH_INTENTS } from '../src/data/searchIntents.ts';
 import { BRAND_DETAILS } from '../src/data/brands.ts';
@@ -752,8 +752,9 @@ for (const post of BLOG_POSTS) {
 }
 
 
-function localContactHtml(locality) {
-  return `<section class="local-contact" aria-label="Atendimento em ${escapeHtml(locality)}"><div class="local-contact-visual"><img src="${COMPANY_INFO.assets.logo}" alt="Santa Catarina Refrigeração" width="160" height="142" loading="lazy"><strong>Conserto de geladeira</strong><span>${escapeHtml(locality)}</span><a href="tel:${COMPANY_INFO.phoneClean}">${COMPANY_INFO.phone}</a></div><div><h2>Converse sobre o atendimento em ${escapeHtml(locality)}</h2><p>Envie o bairro, a marca, o modelo e conte o que aconteceu. A equipe confirma se atende seu endereço e explica as condições da avaliação antes de marcar a visita.</p><a class="local-contact-cta" href="${COMPANY_INFO.whatsappUrl}" target="_blank" rel="noopener noreferrer">Consultar atendimento pelo WhatsApp</a></div></section>`;
+function localContactHtml(city, neighborhood = '') {
+  const locality = neighborhood ? `${neighborhood}, ${city}` : city;
+  return `<section class="local-contact" aria-label="Atendimento em ${escapeHtml(locality)}"><div class="local-contact-visual"><img src="${COMPANY_INFO.assets.logo}" alt="Santa Catarina Refrigeração" width="160" height="142" loading="lazy"><strong>Conserto de geladeira</strong><span>${escapeHtml(locality)}</span><a href="tel:${COMPANY_INFO.phoneClean}">${COMPANY_INFO.phone}</a></div><div><h2>Converse sobre o atendimento em ${escapeHtml(locality)}</h2><p>Envie o bairro, a marca, o modelo e conte o que aconteceu. A equipe confirma se atende seu endereço e explica as condições da avaliação antes de marcar a visita.</p><a class="local-contact-cta" href="${localServiceWhatsApp(city, neighborhood)}" target="_blank" rel="noopener noreferrer">Consultar atendimento pelo WhatsApp</a></div></section>`;
 }
 
 // 9. City Pages & High-Volume Neighborhoods
@@ -782,7 +783,7 @@ for (const city of CITIES_DATA) {
       </div>
 
       <div class="text-center pt-4">
-        <a href="${COMPANY_INFO.whatsappUrl}" class="px-8 py-4 bg-emerald-600 text-white rounded-2xl font-black shadow-lg inline-block">Solicitar Técnico em ${escapeHtml(city.name)}</a>
+        <a href="${localServiceWhatsApp(city.name)}" class="px-8 py-4 bg-emerald-600 text-white rounded-2xl font-black shadow-lg inline-block">Solicitar Técnico em ${escapeHtml(city.name)}</a>
       </div>
     </div>
   `;
@@ -803,10 +804,10 @@ for (const nb of HIGH_VOLUME_NEIGHBORHOODS) {
       <span class="px-3 py-1 bg-cyan-100 text-cyan-900 rounded-full font-bold text-xs">Bairro ${escapeHtml(nb.name)} (${escapeHtml(nb.cityName)}/SC)</span>
       <h1 class="text-3xl sm:text-5xl font-black text-slate-900">Conserto de Geladeira no Bairro ${escapeHtml(nb.name)}</h1>
       <p class="text-slate-700 text-base max-w-3xl leading-relaxed">${escapeHtml(nb.longDescription || nb.snippet)}</p>
-      ${localContactHtml(`${nb.name}, ${nb.cityName}`)}
+      ${localContactHtml(nb.cityName, nb.name)}
       
       <div class="text-center pt-4">
-        <a href="${COMPANY_INFO.whatsappUrl}" class="px-8 py-4 bg-emerald-600 text-white rounded-2xl font-black shadow-lg inline-block">Chamar Técnico no Bairro ${escapeHtml(nb.name)}</a>
+        <a href="${localServiceWhatsApp(nb.cityName, nb.name)}" class="px-8 py-4 bg-emerald-600 text-white rounded-2xl font-black shadow-lg inline-block">Chamar Técnico no Bairro ${escapeHtml(nb.name)}</a>
       </div>
     </div>
   `;
