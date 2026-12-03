@@ -151,13 +151,13 @@ export const CITIES_DATA: CityLocalSEO[] = [
       "Espinheiros", "Itaipava", "Murta", "Santa Regina", "Carvalho"
     ],
     popularLandmarks: ["Praia Brava", "Porto de Itajaí", "Mercado Público de Itajaí", "Igreja Matriz do Santíssimo Sacramento", "Beira-Rio", "Bico do Papagaio"],
-    customSnippet: "Técnicos especializados em Itajaí para conserto de geladeiras, Side by Side e lava e seca na Praia Brava, Fazenda, Cordeiros, São Vicente e Centro.",
-    longDescription: "Principal polo econômico da foz do Rio Itajaí, a cidade conta com atendimento diário de nossa equipe técnica. Atendemos com máxima pontualidade os apartamentos da Praia Brava e Cabeçudas, assim como os bairros de São Vicente, Cordeiros, Vila Operária e Fazenda. Temos ampla expertise em equipamentos inverter de alta tecnologia das marcas Samsung, LG, Electrolux e Brastemp, além de suporte a estabelecimentos comerciais da Beira-Rio.",
+    customSnippet: "Conserto de geladeiras, freezers e refrigeração comercial em Itajaí. Consulte cobertura pelo CEP, condições da avaliação e previsão de visita.",
+    longDescription: "Em Itajaí, a Santa Catarina Refrigeração recebe pedidos de avaliação de geladeiras, freezers e equipamentos de refrigeração comercial no Centro, Fazenda, Cordeiros, São Vicente, Praia Brava e outras áreas. A equipe sai da sede em Navegantes. O horário divulgado para contato é de segunda a sábado, das 8h às 18h; a visita precisa ser combinada conforme o CEP, o equipamento e a agenda. Se o aparelho for de um comércio, informe se está totalmente parado ou perdeu rendimento e indique um período em que a equipe pode acessar o equipamento. O prazo do reparo é confirmado após a avaliação e depende da disponibilidade das peças.",
     highlights: [
-      "Equipe dedicada para a região nobre da Praia Brava e Fazenda",
-      "Atendimento comercial para supermercados, peixarias e restaurantes",
-      "Reparo especializado em placas eletrônicas e compressores Inverter",
-      "Diagnóstico preciso e orçamento sem compromisso no local"
+      "Confirme cobertura pelo CEP e o horário de visita",
+      "Informe se o refrigerador parou ou perdeu rendimento",
+      "Para comércios, combine acesso ao equipamento com a equipe",
+      "Peça a previsão de reparo após a avaliação e consulta de peças"
     ]
   },
   {
