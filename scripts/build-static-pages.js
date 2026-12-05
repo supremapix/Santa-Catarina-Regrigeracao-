@@ -765,7 +765,7 @@ for (const city of CITIES_DATA) {
     ? `Conserto de Geladeira em Navegantes SC | ${COMPANY_INFO.name}`
     : `Conserto de Geladeira em ${city.name} SC | ${COMPANY_INFO.name}`;
   const description = isNavegantes
-    ? `Assistência técnica para geladeiras e refrigeração em Navegantes e região. Atendimento residencial e comercial nos bairros Centro, Gravatá, Meia Praia e São Pedro.`
+    ? city.customSnippet
     : `Assistência técnica para geladeiras, freezers e refrigeração em ${city.name} e região. Atendimento residencial e comercial nos bairros ${city.neighborhoods.slice(0, 4).join(', ')}.`;
 
   const bodyHtml = `
@@ -774,6 +774,15 @@ for (const city of CITIES_DATA) {
       <h1 class="text-3xl sm:text-5xl font-black text-slate-900">Conserto de Geladeira em ${escapeHtml(city.name)} — Assistência Técnica em Domicílio</h1>
       <p class="text-slate-700 text-base max-w-3xl leading-relaxed">${escapeHtml(city.longDescription || city.customSnippet)}</p>
       ${localContactHtml(city.name)}
+      ${isNavegantes ? `
+      <section class="rounded-2xl border p-5 space-y-3 bg-white text-slate-800" aria-labelledby="antes-de-agendar-navegantes">
+        <h2 id="antes-de-agendar-navegantes" class="text-xl font-bold">O que enviar antes de agendar em Navegantes</h2>
+        <ul class="list-disc pl-5 space-y-2">
+          <li>Informe o bairro e o CEP. Se for um apartamento ou comércio no Centro, diga se a portaria precisa autorizar a entrada ou se há horário para acesso.</li>
+          <li>Fotografe a etiqueta do modelo somente se estiver visível, sem mover a geladeira. Conte quando a falha começou e se o problema afeta o freezer, a parte de baixo ou os dois.</li>
+          <li>Se o aparelho mostrou um código no painel, mande uma foto. No pedido, confirme a disponibilidade da visita e as condições da avaliação antes de combinar a ida.</li>
+        </ul>
+      </section>` : ''}
       
       <div class="p-6 bg-slate-50 border rounded-2xl space-y-4">
         <h2 class="text-xl font-bold text-slate-900">Bairros Atendidos em ${escapeHtml(city.name)}:</h2>
