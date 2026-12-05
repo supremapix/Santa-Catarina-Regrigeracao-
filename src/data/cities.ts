@@ -75,7 +75,7 @@ export const CITIES_DATA: CityLocalSEO[] = [
       "Machados", "Volta Grande", "Pedreiras", "Escalvados", "Porto Escalvado"
     ],
     popularLandmarks: ["Aeroporto Internacional de Navegantes", "Praia de Gravatá", "Portonave", "Ferry Boat Navegantes-Itajaí", "Molhe Norte"],
-    customSnippet: "Assistência técnica de geladeiras e refrigeradores em Navegantes/SC. Atendimento no local no Centro, Gravatá e Meia Praia com peças originais e garantia 90 dias.",
+    customSnippet: "Conserto de geladeiras em Navegantes, SC, com sede no Centro. Saiba o que enviar para pedir avaliação no Centro, Gravatá ou Meia Praia.",
     longDescription: "A Santa Catarina Refrigeração conta com endereço físico no Centro de Navegantes (Rua Vereador Nereu Liberato Nunes, 191, CEP 88370-232). Prestamos assistência técnica em domicílio e no comércio para conserto de geladeiras Frost Free, refrigeradores Inverse, side by side, cervejeiras, freezers e lava e seca. Nossos técnicos realizam diagnósticos minuciosos no local com instrumentos de teste elétrico e manifold digital, identificando falhas de degelo, compressores danificados, vazamentos de gás e defeitos em placas eletrônicas.",
     highlights: [
       "Endereço físico no Centro de Navegantes: Rua Vereador Nereu Liberato Nunes, 191",

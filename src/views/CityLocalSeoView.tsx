@@ -87,7 +87,7 @@ export const CityLocalSeoView: React.FC<CityLocalSeoViewProps> = ({ onOpenBookin
   const pageDescription = matchedNeighborhood
     ? `Assistência técnica de geladeiras no bairro ${matchedNeighborhood} em ${city.name}/SC. Atendimento em domicílio com peças originais e garantia 90 dias.`
     : city.slug === 'navegantes'
-    ? `Assistência técnica de geladeiras e refrigeradores em Navegantes/SC. Atendimento no local no Centro, Gravatá e Meia Praia com peças originais e garantia 90 dias.`
+    ? city.customSnippet
     : (city.customSnippet || `Assistência técnica de geladeiras, freezers e refrigeração em ${city.name} e região. Atendimento residencial e comercial com garantia de 90 dias.`);
 
   const citySchema = {
@@ -216,6 +216,17 @@ export const CityLocalSeoView: React.FC<CityLocalSeoViewProps> = ({ onOpenBookin
                 </div>
               </div>
             </TechCard>
+          )}
+
+          {isNavegantesPage && !matchedNeighborhood && (
+            <section className="space-y-3 p-5 bg-white border-2 border-[#12324A]" aria-labelledby="antes-de-agendar-navegantes">
+              <h2 id="antes-de-agendar-navegantes" className="text-xl font-bold text-[#12324A]">O que enviar antes de agendar em Navegantes</h2>
+              <ul className="list-disc pl-5 space-y-2 text-[#12324A]">
+                <li>Informe o bairro e o CEP. Se for um apartamento ou comércio no Centro, diga se a portaria precisa autorizar a entrada ou se há horário para acesso.</li>
+                <li>Fotografe a etiqueta do modelo somente se estiver visível, sem mover a geladeira. Conte quando a falha começou e se o problema afeta o freezer, a parte de baixo ou os dois.</li>
+                <li>Se o aparelho mostrou um código no painel, mande uma foto. No pedido, confirme a disponibilidade da visita e as condições da avaliação antes de combinar a ida.</li>
+              </ul>
+            </section>
           )}
 
           {/* Diagnostic Methodology */}
