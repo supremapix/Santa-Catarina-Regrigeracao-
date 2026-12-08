@@ -798,7 +798,7 @@ export const HIGH_VOLUME_NEIGHBORHOODS: NeighborhoodHighVolume[] = [
       longitude: -48.6289
     },
     snippet: "Assistência técnica de geladeiras, refrigeradores e lava e seca no bairro Gravatá em Navegantes. Atendimento domiciliar ágil com garantia de 90 dias.",
-    longDescription: "O bairro Gravatá é o principal polo litorâneo e residencial de Navegantes, com alta concentração de edifícios residenciais, casas de praia, pousadas e comércio gastronômico na Avenida Prefeito Cirino Adolfo Cabral. Nossa equipe técnica possui rota contínua no bairro, realizando consertos de geladeiras Frost Free que não gelam a parte de baixo, substituição de kits de degelo, recarga de gás ecológico R600a, troca de borrachas com vedação reforçada contra a maresia e reparo em máquinas Lava e Seca Samsung e LG com erro de drenagem ou centrifugação.",
+    longDescription: "No Gravatá, em Navegantes, a Santa Catarina Refrigeração atende consultas sobre geladeiras em casas, apartamentos e comércios. Se o imóvel fica em condomínio perto da Avenida Prefeito Cirino Adolfo Cabral, confirme a janela de acesso da portaria antes de marcar a avaliação. Envie marca, modelo e diga se a falha aparece no refrigerador, no congelador ou nos dois. Em um imóvel que fica fechado parte do mês, conte se o aparelho ficou desligado e quando o problema apareceu. A equipe confirma o atendimento para seu endereço e orienta o agendamento.",
     popularPlaces: ["Avenida Prefeito Cirino Adolfo Cabral", "Pedra da Miraguaia", "Praça do Gravatá", "Corredor Gastronômico da Praia"]
   },
   {
