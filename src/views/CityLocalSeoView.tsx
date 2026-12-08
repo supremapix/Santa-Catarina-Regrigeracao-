@@ -176,7 +176,7 @@ export const CityLocalSeoView: React.FC<CityLocalSeoViewProps> = ({ onOpenBookin
           title={matchedNeighborhood
             ? `Conserto de Geladeira no Bairro ${matchedNeighborhood} (${city.name})`
             : `Conserto de Geladeira em ${city.name} — Atendimento no Local`}
-          subtitle={city.longDescription || city.customSnippet}
+          subtitle={matchedNeighborhoodObj?.slug === 'gravata' ? matchedNeighborhoodObj.longDescription : (city.longDescription || city.customSnippet)}
           breadcrumbs={[
             { label: "Regiões Atendidas", path: "/regioes-atendidas" },
             { label: city.name, path: canonicalUrl }
