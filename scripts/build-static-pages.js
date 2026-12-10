@@ -806,7 +806,7 @@ for (const city of CITIES_DATA) {
 // 10. High-Volume Neighborhoods
 for (const nb of HIGH_VOLUME_NEIGHBORHOODS) {
   const title = `Conserto de Geladeira no Bairro ${nb.name} (${nb.cityName}/SC) | Santa Catarina Refrigeração`;
-  const description = `Atendimento domiciliar rápido no bairro ${nb.name} em ${nb.cityName}/SC. Conserto de geladeiras, lava e seca, freezers e câmaras frias com peças originais e garantia 90 dias.`;
+  const description = nb.slug === "praia-brava" ? nb.snippet : `Atendimento domiciliar rápido no bairro ${nb.name} em ${nb.cityName}/SC. Conserto de geladeiras, lava e seca, freezers e câmaras frias com peças originais e garantia 90 dias.`;
   const canonicalUrl = `/conserto-de-geladeira-${nb.slug}`;
   const bodyHtml = `
     <div class="max-w-7xl mx-auto px-4 py-12 space-y-8">

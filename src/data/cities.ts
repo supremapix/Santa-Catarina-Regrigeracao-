@@ -811,8 +811,8 @@ export const HIGH_VOLUME_NEIGHBORHOODS: NeighborhoodHighVolume[] = [
       latitude: -26.9389,
       longitude: -48.6312
     },
-    snippet: "Conserto de refrigeradores premium Side by Side, French Door e Adegas na Praia Brava em Itajaí. Técnicos especializados com atendimento no mesmo dia e garantia 90 dias.",
-    longDescription: "A Praia Brava em Itajaí destaca-se por seus empreendimentos imobiliários de alto padrão, beach clubs e residências nobres na Brava Norte e Brava Sul. Nossos profissionais são técnicos experientes no diagnóstico e conserto de refrigeradores importados e nacionais topo de linha, como Samsung Family Hub, LG InstaView, Brastemp Gourmand e adegas termoelétricas ou com compressor. Trabalhamos com protetores de piso, ferramentas limpas e peças 100% genuínas com garantia de 90 dias.",
+    snippet: "Conserto de geladeira na Praia Brava, em Itajaí. Veja o que informar ao pedir avaliação de refrigeradores Side by Side e French Door.",
+    longDescription: "Na Praia Brava, em Itajaí, a Santa Catarina Refrigeração recebe pedidos de avaliação de geladeiras, inclusive Side by Side e French Door, em casas e apartamentos. Se a geladeira for embutida, envie uma foto da instalação e da etiqueta do modelo, se estiver visível, sem tentar retirar o aparelho do móvel. Conte se a falha afeta o refrigerador, o freezer ou os dois. Se o imóvel fica em condomínio, confirme com a portaria como funciona o acesso de prestadores. A equipe confirma a disponibilidade da visita para o seu endereço.",
     popularPlaces: ["Avenida José Medeiros Vieira", "Brava Beach Internacional", "Mirante da Praia Brava", "Shopping Brava Mall"]
   },
   {
