@@ -85,7 +85,7 @@ export const CityLocalSeoView: React.FC<CityLocalSeoViewProps> = ({ onOpenBookin
     : `Conserto de Geladeira em ${city.name} SC | SC Refrigeração`;
 
   const pageDescription = matchedNeighborhood
-    ? `Assistência técnica de geladeiras no bairro ${matchedNeighborhood} em ${city.name}/SC. Atendimento em domicílio com peças originais e garantia 90 dias.`
+    ? matchedNeighborhoodObj?.slug === 'praia-brava' ? matchedNeighborhoodObj.snippet : `Assistência técnica de geladeiras no bairro ${matchedNeighborhood} em ${city.name}/SC. Atendimento em domicílio com peças originais e garantia 90 dias.`
     : city.slug === 'navegantes'
     ? city.customSnippet
     : (city.customSnippet || `Assistência técnica de geladeiras, freezers e refrigeração em ${city.name} e região. Atendimento residencial e comercial com garantia de 90 dias.`);
@@ -176,7 +176,7 @@ export const CityLocalSeoView: React.FC<CityLocalSeoViewProps> = ({ onOpenBookin
           title={matchedNeighborhood
             ? `Conserto de Geladeira no Bairro ${matchedNeighborhood} (${city.name})`
             : `Conserto de Geladeira em ${city.name} — Atendimento no Local`}
-          subtitle={matchedNeighborhoodObj?.slug === 'gravata' ? matchedNeighborhoodObj.longDescription : (city.longDescription || city.customSnippet)}
+          subtitle={(matchedNeighborhoodObj?.slug === 'gravata' || matchedNeighborhoodObj?.slug === 'praia-brava') ? matchedNeighborhoodObj.longDescription : (city.longDescription || city.customSnippet)}
           breadcrumbs={[
             { label: "Regiões Atendidas", path: "/regioes-atendidas" },
             { label: city.name, path: canonicalUrl }
