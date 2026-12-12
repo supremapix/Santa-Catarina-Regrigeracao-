@@ -16,6 +16,82 @@ export interface BlogPost {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: "cervejeira-nao-gela-o-que-fazer",
+    title: "Cervejeira não gela: o que fazer antes de chamar o técnico",
+    metaTitle: "Cervejeira Não Gela: Causas e O Que Fazer | SC Refrigeração",
+    metaDescription: "Cervejeira parou de gelar ou não atinge a temperatura ideal? Veja as causas mais comuns, o que conferir com segurança e quando chamar assistência em Navegantes e região.",
+    category: "Diagnóstico & Dicas",
+    datePublished: "2026-12-11",
+    dateModified: "2026-12-11",
+    readTime: "6 min de leitura",
+    author: "Equipe Técnica Santa Catarina Refrigeração",
+    excerpt: "Termostato, condensador sujo, ventilador, borracha e gás: entenda por que a cervejeira perde rendimento, principalmente no calor do litoral, e quais conferências você pode fazer sem abrir o equipamento.",
+    takeaways: [
+      "Cervejeira cheia demais ou com a porta abrindo toda hora perde temperatura e demora a recuperar.",
+      "Condensador empoeirado é uma das causas mais frequentes de cervejeira que não gela no verão.",
+      "Gás refrigerante não acaba sozinho: se faltou gás, existe vazamento para localizar e corrigir.",
+      "Se o motor liga e desliga em ciclos curtos, desligue da tomada e chame o técnico para não queimar o compressor."
+    ],
+    faqs: [
+      { question: "Qual a temperatura ideal de uma cervejeira?", answer: "Depende do modelo e do uso: cervejeiras residenciais costumam trabalhar entre -2°C e 4°C, e as comerciais de exposição geralmente entre 0°C e 4°C. Confira o manual do seu equipamento e evite regular no mínimo absoluto sem necessidade, pois isso força o compressor." },
+      { question: "Posso colocar cerveja quente na cervejeira para gelar rápido?", answer: "Pode, mas em quantidade moderada. Encher a cervejeira de garrafas quentes de uma vez eleva a temperatura interna e exige horas de trabalho contínuo do motor. O ideal é repor aos poucos e manter parte do estoque já gelado." },
+      { question: "A cervejeira faz gelo na parede interna. É normal?", answer: "Uma leve camada pode aparecer em modelos de degelo manual, mas gelo espesso indica entrada de ar úmido (borracha gasta ou porta mal fechada) ou falha no controle de temperatura. Gelo acumulado isola a serpentina e faz a cervejeira gelar menos." },
+      { question: "Vocês atendem cervejeira comercial em bares e mercados?", answer: "Sim. A Santa Catarina Refrigeração atende cervejeiras residenciais e comerciais em Navegantes, Penha, Balneário Piçarras, Itajaí, Balneário Camboriú e região, com atendimento em domicílio pelo WhatsApp (47) 99224-5172." }
+    ],
+    contentHtml: `
+      <p><img src="/images/blog/cervejeira-nao-gela-o-que-fazer.svg" alt="Técnico consertando cervejeira que não gela — Santa Catarina Refrigeração, Navegantes SC" width="1200" height="675" loading="lazy" style="width:100%;height:auto;border-radius:16px" /></p>
+      <h2>Primeiro, confira o básico (sem abrir o equipamento)</h2>
+      <p>Antes de pensar em defeito, verifique se a cervejeira está ligada na tomada correta, se o disjuntor não desarmou e se o termostato ou controlador digital não foi alterado sem querer. Confira também se a porta fecha por completo: garrafas encostadas na borracha e prateleiras fora do trilho são causas simples e muito comuns de perda de temperatura em bares e casas de praia.</p>
+      <h2>Condensador sujo: o vilão do verão no litoral</h2>
+      <p>O condensador é a grade que troca calor com o ambiente. Em cozinhas, bares e áreas gourmet, ele acumula poeira e gordura e passa a trabalhar forçado: a cervejeira gela pouco, o motor não desliga e o consumo de energia sobe. A limpeza periódica dessa grade, sempre com o equipamento desligado da tomada, faz parte da manutenção preventiva e evita a queima do compressor.</p>
+      <h2>Ventiladores, borracha e circulação de ar</h2>
+      <p>Cervejeiras comerciais dependem de ventiladores internos e externos para circular o ar frio e resfriar o condensador. Se um ventilador para, a temperatura sobe mesmo com o motor funcionando. Já a borracha de vedação ressecada pela maresia deixa entrar ar quente e úmido, formando gelo na serpentina e água no fundo do equipamento.</p>
+      <h2>Termostato, sensor e placa eletrônica</h2>
+      <p>Quando o sensor de temperatura descalibra ou o termostato falha, a cervejeira pode desligar cedo demais (não gela) ou nunca desligar (congela as garrafas). Oscilações de energia e raios, comuns nas tempestades de verão em Santa Catarina, também danificam placas eletrônicas e controladores digitais.</p>
+      <h2>E o gás? Cervejeira precisa de recarga?</h2>
+      <p>O gás refrigerante circula em circuito fechado e não se gasta com o tempo. Se a cervejeira perdeu gás, há um vazamento em tubulação, solda ou válvula que precisa ser localizado, corrigido e só então feita a recarga na quantidade correta. Recarregar sem corrigir o vazamento resolve por poucos dias e sai mais caro.</p>
+      <h2>Quando chamar a assistência técnica</h2>
+      <p>Chame o técnico se o motor estala e não parte, se há cheiro de queimado, se o disjuntor cai ao ligar, se forma gelo espesso rapidamente ou se a temperatura não baixa mesmo após as conferências básicas. A Santa Catarina Refrigeração atende em domicílio em Navegantes, Penha, Balneário Piçarras, Itajaí, Balneário Camboriú e região pelo WhatsApp (47) 99224-5172, com garantia de 90 dias nos serviços executados.</p>
+    `
+  },
+  {
+    slug: "geladeira-fazendo-barulho-causas",
+    title: "Geladeira fazendo barulho: quais sons são normais e quais indicam defeito",
+    metaTitle: "Geladeira Fazendo Barulho: Causas e Sinais de Defeito | SC Refrigeração",
+    metaDescription: "Geladeira com barulho de estalo, vibração, zumbido ou água correndo? Saiba quais ruídos são normais, quais indicam defeito e quando chamar assistência em Navegantes e região.",
+    category: "Diagnóstico & Dicas",
+    datePublished: "2026-12-11",
+    dateModified: "2026-12-11",
+    readTime: "5 min de leitura",
+    author: "Equipe Técnica Santa Catarina Refrigeração",
+    excerpt: "Estalos, vibração, zumbido alto e barulho de água: aprenda a diferenciar os sons normais do funcionamento da geladeira dos ruídos que anunciam defeito no compressor, ventilador ou relé de partida.",
+    takeaways: [
+      "Estalos ocasionais e barulho de líquido circulando costumam ser normais em geladeiras Frost Free.",
+      "Estalo repetitivo a cada poucos minutos, sem o motor partir, indica relé de partida ou protetor térmico.",
+      "Vibração forte pode ser apenas nivelamento ou a geladeira encostada na parede ou no móvel.",
+      "Barulho novo acompanhado de perda de refrigeração merece diagnóstico técnico rápido."
+    ],
+    faqs: [
+      { question: "É normal a geladeira fazer estalos de vez em quando?", answer: "Sim. Estalos espaçados podem vir da dilatação dos plásticos internos com a mudança de temperatura e do acionamento do termostato. O sinal de alerta é o estalo repetitivo a cada 2 ou 3 minutos com o motor tentando partir e não conseguindo." },
+      { question: "Por que a geladeira vibra e faz barulho no chão?", answer: "Na maioria dos casos é nivelamento: pés desregulados, piso irregular ou a parte traseira encostada na parede transmitem a vibração do compressor para o ambiente. Ajustar os pés frontais e deixar respiro atrás e nas laterais costuma resolver." },
+      { question: "Barulho de água correndo dentro da geladeira é defeito?", answer: "Geralmente não. O som de líquido circulando é o gás refrigerante passando pela tubulação e o ruído de água pode ser o degelo automático escoando para a bandeja. Só investigue se houver vazamento de água para fora do equipamento." },
+      { question: "Zumbido muito alto pode ser o ventilador?", answer: "Pode. Ventilador do freezer com gelo acumulado nas pás, rolamento gasto ou objeto encostando gera zumbido e até batidas ritmadas. Se o barulho aumenta ao abrir a porta do freezer, a suspeita é ainda maior." }
+    ],
+    contentHtml: `
+      <p><img src="/images/blog/geladeira-fazendo-barulho-causas.svg" alt="Conserto de geladeira fazendo barulho — Santa Catarina Refrigeração, Navegantes SC" width="1200" height="675" loading="lazy" style="width:100%;height:auto;border-radius:16px" /></p>
+      <h2>Sons normais de uma geladeira saudável</h2>
+      <p>Toda geladeira faz algum ruído: o zumbido baixo do compressor trabalhando, o som de líquido circulando pela tubulação, estalos espaçados da dilatação dos plásticos e, nos modelos Frost Free, o ruído do ventilador e da água do degelo escoando. Esses sons aparecem e desaparecem ao longo do dia e não indicam defeito.</p>
+      <h2>Estalo repetitivo: relé de partida e protetor térmico</h2>
+      <p>Se você ouve um clique a cada poucos minutos e percebe que o motor não entra em funcionamento, o defeito costuma estar no relé de partida ou no protetor térmico do compressor. É um reparo geralmente rápido, mas insistir ligando e desligando pode danificar o compressor. Desligue da tomada e chame a assistência.</p>
+      <h2>Vibração e tremedeira: nivelamento e encosto</h2>
+      <p>Geladeira desnivelada vibra, anda sozinha e faz as garrafas tilintarem. Ajuste os pés niveladores, confira se nenhum objeto caiu atrás do equipamento e mantenha distância da parede para o calor do condensador sair. Se a vibração continua forte mesmo nivelada, pode haver desgaste nas borrachas de apoio do compressor.</p>
+      <h2>Barulho no freezer: ventilador e gelo acumulado</h2>
+      <p>Batidas ritmadas ou zumbido alto vindos do freezer indicam ventilador encostando em gelo acumulado, sinal de falha no sistema de degelo automático. Além do barulho, esse defeito faz a parte de baixo da geladeira parar de gelar em poucos dias, por isso merece atendimento rápido.</p>
+      <h2>Quando o barulho pede técnico</h2>
+      <p>Procure assistência se o ruído é novo e crescente, se vem acompanhado de perda de refrigeração, cheiro de queimado, queda de disjuntor ou motor que não desliga nunca. A Santa Catarina Refrigeração atende em domicílio em Navegantes, Penha, Balneário Piçarras, Itajaí, Balneário Camboriú e região pelo WhatsApp (47) 99224-5172, com garantia de 90 dias nos serviços executados.</p>
+    `
+  },
+  {
     slug: "geladeira-nao-gela-7-causas",
     title: "Geladeira não gela: conheça as 7 causas mais comuns e o que fazer",
     metaTitle: "Geladeira Não Gela: 7 Causas Comuns e Como Resolver | Blog SC Refrigeração",
