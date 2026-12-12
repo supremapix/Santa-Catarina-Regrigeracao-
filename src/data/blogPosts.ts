@@ -16,6 +16,82 @@ export interface BlogPost {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: "freezer-horizontal-ou-vertical-qual-escolher",
+    title: "Freezer horizontal ou vertical: qual escolher para casa, comércio e casa de praia",
+    metaTitle: "Freezer Horizontal ou Vertical: Qual Escolher? | SC Refrigeração",
+    metaDescription: "Freezer horizontal ou vertical? Compare capacidade, organização, consumo, degelo e uso no comércio e na casa de praia para escolher o modelo certo em Navegantes e região.",
+    category: "Guia de Compra & Uso",
+    datePublished: "2026-12-12",
+    dateModified: "2026-12-12",
+    readTime: "6 min de leitura",
+    author: "Equipe Técnica Santa Catarina Refrigeração",
+    excerpt: "Capacidade útil, organização, abertura da tampa, degelo e espaço ocupado: os critérios práticos que decidem entre freezer horizontal e vertical para residência, mercado, restaurante e casa de praia no litoral catarinense.",
+    takeaways: [
+      "Freezer horizontal guarda mais volume no mesmo preço e perde menos frio ao abrir, mas ocupa mais chão e dificulta achar itens no fundo.",
+      "Freezer vertical organiza por prateleiras e gavetas e ocupa menos espaço de piso, ideal para cozinha e área de serviço apertadas.",
+      "No comércio com abertura frequente, tampa de vidro e organização por cestos fazem mais diferença que o formato sozinho.",
+      "Em casa de praia, pense no uso fora de temporada: borracha, maresia e degelo pesam tanto quanto a capacidade."
+    ],
+    faqs: [
+      { question: "Freezer horizontal gasta menos energia que o vertical?", answer: "Em geral, o horizontal perde menos ar frio a cada abertura, porque o ar gelado fica retido no fundo da cuba. Mas o consumo real depende de capacidade, vedação da tampa, temperatura regulada e frequência de abertura. Compare a etiqueta de consumo dos modelos que você está avaliando, na mesma faixa de litros." },
+      { question: "Qual freezer é melhor para mercado e restaurante?", answer: "Para exposição e venda, o horizontal com tampa de vidro é o mais usado, porque o cliente vê o produto sem abrir. Para estoque interno e organização por tipo de alimento, o vertical com prateleiras facilita a separação e a conferência rápida. Muitos comércios usam os dois: exposição no salão e estoque no fundo." },
+      { question: "Freezer vertical frost free precisa de degelo manual?", answer: "Não. Modelos frost free fazem o degelo automático e não acumulam gelo nas paredes. Já freezers horizontais e verticais de degelo manual precisam ser desligados periodicamente para retirar a camada de gelo, que funciona como isolante e faz o equipamento gastar mais." },
+      { question: "Vocês consertam freezer horizontal e vertical em domicílio?", answer: "Sim. A Santa Catarina Refrigeração atende freezers horizontais e verticais, residenciais e comerciais, em Navegantes, Penha, Balneário Piçarras, Itajaí, Balneário Camboriú e região, pelo WhatsApp (47) 99224-5172, com garantia de 90 dias nos serviços executados." }
+    ],
+    contentHtml: `
+      <p><img src="/images/blog/freezer-horizontal-ou-vertical-qual-escolher.svg" alt="Freezer horizontal e freezer vertical abertos com alimentos congelados — Santa Catarina Refrigeração, Navegantes SC" width="1200" height="675" loading="lazy" style="width:100%;height:auto;border-radius:16px" /></p>
+      <h2>A diferença prática entre os dois formatos</h2>
+      <p>O freezer horizontal é uma cuba com tampa que abre para cima: o frio fica concentrado no fundo, a capacidade útil é grande e ele aceita peças inteiras e volumes irregulares. O freezer vertical abre como uma geladeira, com prateleiras e gavetas: você enxerga tudo de frente, mas o ar frio escapa a cada abertura de porta. Nenhum dos dois é melhor em tudo — a escolha certa depende de espaço, rotina de uso e tipo de alimento guardado.</p>
+      <h2>Quando o freezer horizontal compensa mais</h2>
+      <p>Escolha o horizontal se a prioridade é guardar muito volume: compras do mês, carnes para churrasco, peixes e frutos do mar da temporada, estoque de restaurante ou de mercado. Ele também é o formato clássico de exposição com tampa de vidro no comércio. Os pontos de atenção são o espaço de piso que ele ocupa, a dificuldade de alcançar itens no fundo da cuba e o degelo manual na maioria dos modelos — camada grossa de gelo nas paredes isola o frio e aumenta o consumo.</p>
+      <h2>Quando o freezer vertical compensa mais</h2>
+      <p>Escolha o vertical se o espaço de chão é curto e a organização manda: prateleiras e gavetas separam carnes, massas, sorvetes e marmitas, e ninguém precisa cavar a cuba para achar um pacote. Modelos frost free dispensam o degelo manual, o que ajuda muito em apartamento e casa de praia. Em compensação, a capacidade por litro costuma custar mais e cada abertura de porta troca o ar frio por ar quente da cozinha.</p>
+      <h2>Casa de praia no litoral: maresia e fora de temporada</h2>
+      <p>Em Navegantes, Penha, Balneário Piçarras e Balneário Camboriú, a maresia resseca borrachas de vedação e corrói grades e dobradiças. Se o freezer fica meses desligado fora de temporada, esvazie, faça o degelo, seque bem o interior e deixe a tampa ou porta entreaberta para não criar mofo. Ao religar na temporada, confira a vedação com o teste da folha de papel: feche a porta sobre uma folha e puxe — se sair sem resistência, a borracha não está vedando.</p>
+      <h2>Capacidade: como não errar no tamanho</h2>
+      <p>Pense no maior volume que você realmente guarda, não na média. Freezer grande demais e quase vazio trabalha forçado para manter o frio e gasta energia à toa; freezer pequeno demais fica superlotado, bloqueia a circulação de ar e congela mal. Deixe espaço entre os pacotes, não encoste alimentos nas paredes de troca de calor e evite guardar comida ainda quente.</p>
+      <h2>Já tem freezer e ele não congela direito?</h2>
+      <p>Antes de trocar de equipamento, vale diagnosticar: termostato desregulado, borracha gasta, condensador empoeirado, ventilador parado e vazamento de gás estão entre as causas mais comuns — veja nosso guia de <a href="/freezer-nao-congela">freezer que não congela</a>. A Santa Catarina Refrigeração faz <a href="/conserto-de-freezer">conserto de freezer horizontal e vertical</a> em domicílio em Navegantes e região pelo WhatsApp (47) 99224-5172, com garantia de 90 dias nos serviços executados.</p>
+    `
+  },
+  {
+    slug: "geladeira-sem-energia-quanto-tempo-alimentos",
+    title: "Faltou luz: quanto tempo a geladeira e o freezer seguram os alimentos",
+    metaTitle: "Geladeira Sem Energia: Quanto Tempo os Alimentos Duram? | SC Refrigeração",
+    metaDescription: "Acabou a energia? Saiba quanto tempo geladeira e freezer mantêm os alimentos seguros com a porta fechada, o que descartar e como proteger o equipamento na volta da luz.",
+    category: "Diagnóstico & Dicas",
+    datePublished: "2026-12-12",
+    dateModified: "2026-12-12",
+    readTime: "5 min de leitura",
+    author: "Equipe Técnica Santa Catarina Refrigeração",
+    excerpt: "Com a porta fechada, a geladeira segura o frio por algumas horas e o freezer cheio por muito mais. Veja os tempos de referência, os sinais de descarte e os cuidados com o compressor quando a energia volta.",
+    takeaways: [
+      "Com a porta fechada, a geladeira mantém os alimentos seguros por cerca de 4 horas sem energia.",
+      "Freezer cheio e fechado segura a temperatura por cerca de 48 horas; meio cheio, cerca de 24 horas.",
+      "Cada abertura de porta encurta esses prazos: durante a queda, só abra se for indispensável.",
+      "Na volta da energia, espere alguns minutos antes de religar e confira se o motor partiu normalmente."
+    ],
+    faqs: [
+      { question: "Posso abrir a geladeira durante a falta de energia?", answer: "Evite. Cada abertura troca o ar frio de dentro pelo ar quente do ambiente e encurta o tempo de conservação. Se precisar pegar algo, planeje antes, pegue tudo de uma vez e feche rápido. Os prazos de referência valem para a porta mantida fechada." },
+      { question: "Alimento descongelou no freezer. Posso recongelar?", answer: "Se o alimento ainda está frio ao toque e com cristais de gelo, em geral pode ser recongelado ou cozinhado logo. Se descongelou por completo e ficou horas em temperatura ambiente, o seguro é descartar — principalmente carnes, peixes, laticínios e comida pronta. Na dúvida, não arrisque: cheiro e aparência nem sempre denunciam contaminação." },
+      { question: "A energia voltou e a geladeira não liga. O que pode ser?", answer: "Confira tomada, disjuntor e se outros aparelhos ligaram. Oscilações e picos na volta da energia podem queimar relé de partida, protetor térmico ou placa eletrônica. Se o motor estala e não parte, desligue da tomada e chame a assistência para não danificar o compressor." },
+      { question: "Vocês atendem geladeira que parou depois de queda de energia?", answer: "Sim. A Santa Catarina Refrigeração atende em domicílio em Navegantes, Penha, Balneário Piçarras, Itajaí, Balneário Camboriú e região pelo WhatsApp (47) 99224-5172, com garantia de 90 dias nos serviços executados." }
+    ],
+    contentHtml: `
+      <p><img src="/images/blog/geladeira-sem-energia-quanto-tempo-alimentos.svg" alt="Geladeira aberta durante falta de energia em cozinha ao entardecer — Santa Catarina Refrigeração, Navegantes SC" width="1200" height="675" loading="lazy" style="width:100%;height:auto;border-radius:16px" /></p>
+      <h2>Os tempos de referência com a porta fechada</h2>
+      <p>Sem energia e com a porta fechada, uma geladeira mantém os alimentos em temperatura segura por cerca de 4 horas. O freezer segura por bem mais tempo: cheio, cerca de 48 horas; meio cheio, cerca de 24 horas. Esses são valores de referência de segurança alimentar e caem rápido se a porta for aberta várias vezes ou se o ambiente estiver muito quente, como nas tardes de verão do litoral catarinense.</p>
+      <h2>O que fazer durante a queda de energia</h2>
+      <p>Mantenha geladeira e freezer fechados e resista à curiosidade de conferir a temperatura toda hora. Se a previsão de retorno for longa, agrupe os alimentos mais perecíveis, coloque gelo ou bolsas térmicas congeladas junto deles e, se possível, transfira carnes e laticínios para o freezer, que conserva o frio por mais tempo. Anote o horário em que a energia caiu para decidir depois o que ainda está seguro.</p>
+      <h2>O que descartar quando a luz voltar</h2>
+      <p>Alimentos perecíveis que ficaram mais de 2 horas acima de 4°C devem ser descartados: carnes, peixes, frango, leite e derivados, ovos cozidos, comida pronta e molhos abertos entram nessa lista. Congelados que ainda têm cristais de gelo e estão frios ao toque podem ser recongelados ou preparados na hora. Não prove para testar: contaminação nem sempre altera cheiro ou sabor.</p>
+      <h2>Cuidados com o equipamento na volta da energia</h2>
+      <p>A volta da luz costuma vir com oscilação de tensão, e é nesse momento que relés, placas eletrônicas e compressores sofrem. Se puder, desligue a geladeira da tomada durante a queda e religue alguns minutos depois que a energia estabilizar. Evite ligar e desligar repetidamente em intervalos curtos: o compressor precisa de pausa para equalizar a pressão antes de partir de novo.</p>
+      <h2>Sinais de que a queda danificou a geladeira</h2>
+      <p>Chame a assistência se, depois do retorno, o motor estala e não parte, o disjuntor cai ao ligar, há cheiro de queimado, o painel apita ou pisca sem parar, ou a geladeira liga mas não gela — veja também nosso guia de <a href="/blog/geladeira-nao-gela-7-causas">geladeira que não gela</a>. A Santa Catarina Refrigeração faz <a href="/conserto-de-geladeira">conserto de geladeira</a> em domicílio em Navegantes, Penha, Balneário Piçarras, Itajaí, Balneário Camboriú e região pelo WhatsApp (47) 99224-5172, com garantia de 90 dias nos serviços executados.</p>
+    `
+  },
+  {
     slug: "cervejeira-nao-gela-o-que-fazer",
     title: "Cervejeira não gela: o que fazer antes de chamar o técnico",
     metaTitle: "Cervejeira Não Gela: Causas e O Que Fazer | SC Refrigeração",
