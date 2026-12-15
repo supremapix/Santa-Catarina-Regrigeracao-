@@ -16,6 +16,86 @@ export interface BlogPost {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: "geladeira-vazando-agua-causas",
+    title: "Geladeira vazando água: causas mais comuns e o que fazer",
+    metaTitle: "Geladeira Vazando Água: Causas e O Que Fazer | SC Refrigeração",
+    metaDescription: "Geladeira vazando água por baixo, por dentro ou atrás? Veja as causas mais comuns, o que conferir com segurança e quando chamar assistência em Navegantes e região.",
+    category: "Diagnóstico & Dicas",
+    datePublished: "2026-12-15",
+    dateModified: "2026-12-15",
+    readTime: "6 min de leitura",
+    author: "Equipe Técnica Santa Catarina Refrigeração",
+    excerpt: "Dreno de degelo entupido, bandeja trincada, borracha gasta e gelo acumulado estão entre as causas mais frequentes de água no chão da cozinha. Saiba diferenciar cada uma pelo local do vazamento.",
+    takeaways: [
+      "Água dentro, no fundo do refrigerador, costuma indicar dreno de degelo entupido.",
+      "Poça embaixo ou atrás da geladeira pode ser bandeja de evaporação trincada ou transbordando.",
+      "Suor e gotas na porta apontam para borracha de vedação gasta, comum com a maresia do litoral.",
+      "Se o vazamento vem acompanhado de perda de refrigeração, desligue e chame o técnico."
+    ],
+    faqs: [
+      { question: "Geladeira vazando água por baixo é perigoso?", answer: "Água perto de tomada, fiação e do compressor é risco elétrico. Seque o chão, evite pisar descalço na poça e, se o vazamento for grande ou contínuo, desligue a geladeira da tomada até o diagnóstico. Vazamento pequeno e antigo também apodrece móveis e o piso." },
+      { question: "Posso desentupir o dreno da geladeira sozinho?", answer: "Em alguns modelos o orifício do dreno fica visível no fundo do compartimento e pode ser limpo com cuidado, sem objetos pontiagudos. Se a água volta em poucos dias, o entupimento está mais fundo ou há gelo bloqueando o canal, e aí o serviço precisa de desmontagem técnica." },
+      { question: "Por que forma água dentro da geladeira, embaixo das gavetas?", answer: "Na maioria dos casos é o dreno do degelo automático entupido: a água que deveria descer para a bandeja sobre o motor transborda para dentro. Também pode ser excesso de umidade por borracha gasta ou porta que não fecha por completo." },
+      { question: "Vocês consertam geladeira vazando água em domicílio?", answer: "Sim. A Santa Catarina Refrigeração atende em domicílio em Navegantes, Penha, Balneário Piçarras, Itajaí, Balneário Camboriú e região pelo WhatsApp (47) 99224-5172, com garantia de 90 dias nos serviços executados." }
+    ],
+    contentHtml: `
+      <p><img src="/images/blog/geladeira-vazando-agua-causas.svg" alt="Técnico inspecionando geladeira vazando água no chão da cozinha — Santa Catarina Refrigeração, Navegantes SC" width="1200" height="675" loading="lazy" style="width:100%;height:auto;border-radius:16px" /></p>
+      <h2>O local da água já entrega a causa provável</h2>
+      <p>Antes de pensar em peça quebrada, observe onde a água aparece. Água acumulada dentro da geladeira, sob as gavetas de legumes, aponta para o dreno de degelo. Poça no chão, embaixo ou atrás do equipamento, aponta para a bandeja de evaporação. Gotas e suor na porta e nas laterais apontam para vedação. Cada caso tem conserto diferente, e confundir os três é o motivo de muita geladeira voltar a vazar depois de um reparo apressado.</p>
+      <h2>Dreno de degelo entupido</h2>
+      <p>Nas geladeiras Frost Free, a água do degelo automático desce por um canal até a bandeja sobre o compressor, onde evapora com o calor do motor. Restos de alimento, lodo e gelo podem bloquear esse canal. O resultado é água escorrendo para dentro do refrigerador e, em casos avançados, gelo acumulado no fundo do freezer bloqueando a circulação de ar — a geladeira passa a gelar mal embaixo, como explicamos no guia de <a href="/blog/geladeira-nao-gela-7-causas">geladeira que não gela</a>.</p>
+      <h2>Bandeja de evaporação trincada ou transbordando</h2>
+      <p>A bandeja que fica sobre o compressor pode trincar com o calor e o tempo, ou transbordar quando o degelo produz água demais, por exemplo com a porta abrindo toda hora em dias de festa. A água então escorre para o chão, geralmente atrás ou embaixo da geladeira, e muita gente confunde com vazamento de cano da cozinha.</p>
+      <h2>Borracha de vedação gasta e maresia</h2>
+      <p>No litoral de Navegantes, Penha e Balneário Piçarras, a maresia resseca a borracha de vedação. Com a porta mal vedada, entra ar quente e úmido sem parar: forma suor nas paredes internas, gotas escorrem, o motor trabalha mais e o consumo sobe. Faça o teste da folha de papel: feche a porta sobre uma folha e puxe; se sair sem resistência, a borracha não está vedando.</p>
+      <h2>Gelo acumulado e falha no degelo automático</h2>
+      <p>Quando o kit de degelo (sensor, resistência ou fusível) falha, o gelo toma conta da serpentina do freezer. Além de bloquear o ar frio, esse gelo derrete de uma vez quando o equipamento é desligado ou a energia cai, gerando uma enxurrada inesperada. Se a sua geladeira vazou depois de uma falta de luz, veja também o guia sobre <a href="/blog/geladeira-sem-energia-quanto-tempo-alimentos">geladeira sem energia</a>.</p>
+      <h2>O que você pode conferir com segurança</h2>
+      <p>Seque a água, confira se a porta fecha por completo sem potes encostando na borracha, verifique o nivelamento (geladeira inclinada para a frente faz a água escorrer para fora) e observe por um dia onde a água reaparece. Não use faca ou objeto pontiagudo para quebrar gelo: a tubulação de alumínio fura fácil e o prejuízo é grande.</p>
+      <h2>Quando chamar a assistência técnica</h2>
+      <p>Chame o técnico se o vazamento volta em poucos dias, se há gelo espesso no fundo do freezer, se a geladeira perdeu refrigeração ou se a água aparece perto de fiação e tomada. A Santa Catarina Refrigeração faz <a href="/conserto-de-geladeira">conserto de geladeira</a> em domicílio em Navegantes, Penha, Balneário Piçarras, Itajaí, Balneário Camboriú e região pelo WhatsApp (47) 99224-5172, com garantia de 90 dias nos serviços executados.</p>
+    `
+  },
+  {
+    slug: "frigobar-nao-gela-o-que-fazer",
+    title: "Frigobar não gela: o que conferir antes de chamar o técnico",
+    metaTitle: "Frigobar Não Gela: Causas e O Que Fazer | SC Refrigeração",
+    metaDescription: "Frigobar parou de gelar ou só refresca? Veja as causas mais comuns em pousadas, hotéis e casas de praia, o que conferir com segurança e quando chamar assistência.",
+    category: "Diagnóstico & Dicas",
+    datePublished: "2026-12-15",
+    dateModified: "2026-12-15",
+    readTime: "5 min de leitura",
+    author: "Equipe Técnica Santa Catarina Refrigeração",
+    excerpt: "Termostato, borracha ressecada pela maresia, ventilação abafada dentro do móvel e vazamento de gás: entenda por que o frigobar perde rendimento, principalmente na temporada de verão.",
+    takeaways: [
+      "Frigobar embutido sem respiro no móvel superaquece e gela pouco, mesmo sem defeito.",
+      "Borracha ressecada pela maresia é causa frequente em pousadas e casas de praia.",
+      "Gás de frigobar não acaba sozinho: se faltou, há vazamento para localizar e corrigir.",
+      "Motor que estala e não parte pede desligar da tomada e chamar o técnico."
+    ],
+    faqs: [
+      { question: "Frigobar precisa de espaço de ventilação ao redor?", answer: "Sim. O calor retirado de dentro precisa sair pela parte traseira e pelas laterais. Frigobar totalmente embutido em móvel fechado, sem respiro, trabalha forçado, gela pouco e pode queimar o compressor. Siga as distâncias do manual do modelo." },
+      { question: "Qual a temperatura normal de um frigobar?", answer: "Depende do modelo e do ajuste do termostato, mas em geral o compartimento principal trabalha entre 2°C e 8°C. Bebidas colocadas quentes e em grande quantidade levam horas para gelar em um frigobar pequeno; reponha aos poucos." },
+      { question: "Frigobar com gelo acumulado na parede interna é defeito?", answer: "Uma camada fina pode ser normal em modelos de degelo manual. Gelo espesso indica entrada de ar úmido pela borracha, porta mal fechada ou termostato que não desliga. Esse gelo isola a parede de troca de calor e o frigobar passa a gelar menos." },
+      { question: "Vocês atendem frigobar de pousada e hotel?", answer: "Sim. A Santa Catarina Refrigeração atende frigobares residenciais e de pousadas e hotéis em Navegantes, Penha, Balneário Piçarras, Itajaí, Balneário Camboriú e região, em domicílio, pelo WhatsApp (47) 99224-5172, com garantia de 90 dias nos serviços executados." }
+    ],
+    contentHtml: `
+      <p><img src="/images/blog/frigobar-nao-gela-o-que-fazer.svg" alt="Técnico verificando a borracha de frigobar que não gela em pousada — Santa Catarina Refrigeração, Navegantes SC" width="1200" height="675" loading="lazy" style="width:100%;height:auto;border-radius:16px" /></p>
+      <h2>Primeiro, confira o básico</h2>
+      <p>Verifique se o frigobar está ligado na tomada correta, se o disjuntor não desarmou e se o termostato não foi girado para o mínimo por engano — em pousada e casa de praia, hóspede e visita mexem no botão sem perceber. Confira também se a porta fecha por completo: garrafas altas na porta e prateleiras fora do lugar deixam uma fresta que acaba com a refrigeração de um equipamento pequeno.</p>
+      <h2>Ventilação abafada: o erro mais comum na instalação</h2>
+      <p>Frigobar embutido em móvel de quarto, área gourmet ou escritório precisa de respiro atrás e nas laterais para dissipar o calor do condensador. Sem esse respiro, o motor trabalha sem parar, o interior só refresca e o consumo sobe. Na temporada de verão do litoral catarinense, com o ambiente quente e o frigobar cheio de bebidas, esse problema aparece de uma vez.</p>
+      <h2>Borracha de vedação e maresia</h2>
+      <p>A borracha ressecada ou deformada deixa entrar ar quente e úmido, forma gelo na parede interna e faz o frigobar perder temperatura. Em Navegantes, Penha e Balneário Piçarras, a maresia acelera esse desgaste. Faça o teste da folha de papel na porta: se a folha sai sem resistência ao puxar, a vedação está comprometida.</p>
+      <h2>Termostato, relé de partida e compressor</h2>
+      <p>Se o frigobar não liga de jeito nenhum, as suspeitas são termostato, relé de partida e protetor térmico. Estalo repetitivo a cada poucos minutos, sem o motor partir, é sinal clássico de relé ou protetor: desligue da tomada para não danificar o compressor e chame a assistência. Oscilações de energia e raios de verão também queimam esses componentes.</p>
+      <h2>E o gás do frigobar?</h2>
+      <p>O gás refrigerante circula em circuito fechado e não se gasta com o tempo. Se o motor funciona direto e o frigobar não gela, pode haver vazamento em tubulação ou solda — situação parecida com a que explicamos no guia <a href="/blog/gas-da-geladeira-acabou-mitos-e-verdades">o gás da geladeira acabou?</a>. A correção é localizar e vedar o vazamento antes de qualquer recarga; só completar o gás resolve por poucos dias.</p>
+      <h2>Quando chamar a assistência técnica</h2>
+      <p>Chame o técnico se o motor estala e não parte, se há cheiro de queimado, se o disjuntor cai ao ligar, se forma gelo espesso rápido ou se a temperatura não baixa mesmo após as conferências básicas. A Santa Catarina Refrigeração faz <a href="/conserto-de-frigobar">conserto de frigobar</a> em domicílio em Navegantes, Penha, Balneário Piçarras, Itajaí, Balneário Camboriú e região pelo WhatsApp (47) 99224-5172, com garantia de 90 dias nos serviços executados.</p>
+    `
+  },
+  {
     slug: "freezer-horizontal-ou-vertical-qual-escolher",
     title: "Freezer horizontal ou vertical: qual escolher para casa, comércio e casa de praia",
     metaTitle: "Freezer Horizontal ou Vertical: Qual Escolher? | SC Refrigeração",
