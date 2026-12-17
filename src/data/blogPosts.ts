@@ -16,6 +16,84 @@ export interface BlogPost {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: "side-by-side-nao-gela-um-lado",
+    title: "Side by Side não gela de um lado: por que só um compartimento perde o frio",
+    metaTitle: "Side by Side Não Gela de Um Lado: Causas | SC Refrigeração",
+    metaDescription: "Sua Side by Side gela o freezer mas não o refrigerador, ou o contrário? Entenda o papel do damper, do ventilador e do degelo e quando chamar assistência em Navegantes e região.",
+    category: "Diagnóstico & Dicas",
+    datePublished: "2026-12-17",
+    dateModified: "2026-12-17",
+    readTime: "6 min de leitura",
+    author: "Equipe Técnica Santa Catarina Refrigeração",
+    excerpt: "Na Side by Side, quem produz o frio é o freezer: o ar gelado passa para o lado do refrigerador por um duto controlado. Quando um lado perde temperatura, a causa quase sempre está nesse caminho do ar.",
+    takeaways: [
+      "Na maioria das Side by Side, só o freezer tem serpentina: o refrigerador recebe ar frio por um duto com damper.",
+      "Gelo acumulado no fundo do freezer bloqueia a passagem de ar e o lado do refrigerador esquenta primeiro.",
+      "Ventilador do evaporador parado ou damper travado deixam um lado sem circulação de ar frio.",
+      "Borracha da porta do lado quente e excesso de potes encostados na saída de ar agravam o problema."
+    ],
+    faqs: [
+      { question: "Por que a Side by Side gela o freezer mas não gela o refrigerador?", answer: "Porque o frio é produzido no freezer e o ar gelado chega ao refrigerador por um duto. Se esse duto está bloqueado por gelo, se o damper que regula a passagem travou fechado ou se o ventilador parou, o freezer continua gelando e o refrigerador perde temperatura." },
+      { question: "Desligar a Side by Side por 24 horas resolve o gelo no duto?", answer: "Pode resolver temporariamente quando a causa é só gelo acumulado por porta mal fechada ou umidade excessiva. Se o gelo volta em poucos dias, há falha no sistema de degelo automático (sensor, resistência ou fusível) e o conserto precisa de diagnóstico técnico." },
+      { question: "Lado do freezer da Side by Side não congela, mas o refrigerador gela: o que pode ser?", answer: "Nesse caso a suspeita muda: ventilador do condensador, sujeira na serpentina externa, borracha da porta do freezer ou início de perda de rendimento do compressor. Como o freezer exige a temperatura mais baixa, ele é o primeiro a mostrar perda de desempenho do sistema." },
+      { question: "Vocês consertam Side by Side e French Door em domicílio?", answer: "Sim. A Santa Catarina Refrigeração faz conserto de Side by Side e French Door em domicílio em Navegantes, Penha, Balneário Piçarras, Itajaí, Balneário Camboriú e região pelo WhatsApp (47) 99224-5172, com garantia de 90 dias nos serviços executados." }
+    ],
+    contentHtml: `
+      <p><img src="/images/blog/side-by-side-nao-gela-um-lado.svg" alt="Técnico medindo a temperatura do freezer de geladeira Side by Side que não gela de um lado — Santa Catarina Refrigeração, Navegantes SC" width="1200" height="675" loading="lazy" style="width:100%;height:auto;border-radius:16px" /></p>
+      <h2>Como a Side by Side distribui o frio</h2>
+      <p>Diferente da geladeira duplex comum, a Side by Side e a French Door concentram a serpentina do evaporador no compartimento do freezer. Um ventilador empurra o ar gelado para o freezer e, por um duto lateral, para o refrigerador. Quem dosifica quanto ar frio passa para o lado do refrigerador é uma portinhola chamada damper, manual ou eletrônica conforme o modelo. Por isso, quando um lado perde o frio e o outro continua normal, o defeito raramente é o compressor: quase sempre está no caminho desse ar.</p>
+      <h2>Gelo no fundo do freezer bloqueando o duto</h2>
+      <p>É a causa mais comum. Quando o degelo automático falha — sensor, resistência ou fusível do kit de degelo — o gelo cresce sobre a serpentina e fecha a passagem de ar para o refrigerador. O sintoma clássico: freezer gelando bem (às vezes até demais, com gelo visível nas paredes e nos alimentos) e refrigerador morno, com bebidas que não gelam. É o mesmo mecanismo que explicamos no guia de <a href="/blog/geladeira-nao-gela-7-causas">geladeira que não gela</a>, concentrado em um lado só.</p>
+      <h2>Ventilador do evaporador e damper</h2>
+      <p>Se o ventilador que distribui o ar para, o frio fica preso no freezer. Sinal típico: silêncio anormal com a porta fechada e ruído que muda ao abrir e fechar a porta do freezer (em muitos modelos o ventilador desliga com a porta aberta). Já o damper travado fechado impede a passagem mesmo com o ventilador bom; travado aberto, congela alimentos no refrigerador. Os dois diagnósticos exigem medição e desmontagem parcial — não tente forçar a portinhola com objetos, ela quebra fácil.</p>
+      <h2>Borracha, organização interna e maresia</h2>
+      <p>No litoral de Navegantes, Penha e Balneário Piçarras, a maresia resseca a borracha das portas. Porta do refrigerador mal vedada deixa entrar ar quente e úmido sem parar: o lado esquenta e ainda forma mais gelo no freezer, alimentando o problema. Some a isso potes e garrafas encostados na saída de ar do duto e prateleiras lotadas bloqueando a circulação. Faça o teste da folha de papel na porta e reorganize o interior sem encostar nada nas saídas de ar antes de concluir que é defeito.</p>
+      <h2>O que conferir com segurança</h2>
+      <p>Confira se as duas portas fecham por completo, se nada bloqueia as saídas de ar internas, se o ajuste de temperatura não foi alterado por engano e se há gelo visível no fundo do freezer. Se houver gelo espesso, desligar da tomada por 24 horas com as portas abertas derrete o bloqueio e serve como teste: se o problema voltar em uma ou duas semanas, a falha é do degelo automático e precisa de técnico.</p>
+      <h2>Quando chamar a assistência técnica</h2>
+      <p>Chame o técnico se um lado continua morno após as conferências, se o gelo volta rápido, se o ventilador não gira ou faz ruído estranho, ou se o painel mostra código de erro. A Santa Catarina Refrigeração faz <a href="/conserto-de-side-by-side">conserto de Side by Side</a> em domicílio em Navegantes, Penha, Balneário Piçarras, Itajaí, Balneário Camboriú e região pelo WhatsApp (47) 99224-5172, com garantia de 90 dias nos serviços executados.</p>
+    `
+  },
+  {
+    slug: "chopeira-nao-gela-o-que-fazer",
+    title: "Chopeira não gela: causas mais comuns em bares, restaurantes e em casa",
+    metaTitle: "Chopeira Não Gela: Causas e O Que Fazer | SC Refrigeração",
+    metaDescription: "Chopeira saindo quente, com espuma demais ou sem gelar o barril? Veja as causas mais comuns, o que conferir com segurança e quando chamar assistência no litoral norte de SC.",
+    category: "Refrigeração Comercial",
+    datePublished: "2026-12-17",
+    dateModified: "2026-12-17",
+    readTime: "6 min de leitura",
+    author: "Equipe Técnica Santa Catarina Refrigeração",
+    excerpt: "Pré-resfriador sujo, banco de gelo derretido, termostato desregulado e condensador abafado embaixo do balcão: os motivos de a chopeira perder o ponto bem na alta temporada.",
+    takeaways: [
+      "Chopeira a gelo depende do banco de gelo formado no pré-resfriador: sem ele, o chope sai quente e espumando.",
+      "Condensador sujo ou abafado embaixo do balcão é causa frequente em bares e quiosques de praia.",
+      "Espuma excessiva nem sempre é defeito: pressão do CO2 e temperatura do barril também entram na conta.",
+      "Na alta temporada, a manutenção preventiva antes do verão evita parar de vender no pico."
+    ],
+    faqs: [
+      { question: "Por que a chopeira só espuma e o chope sai quente?", answer: "Espuma em excesso com chope quente costuma indicar temperatura alta no pré-resfriador (banco de gelo insuficiente ou sistema sem rendimento) ou barril armazenado quente. Pressão de CO2 fora do ajuste do estilo também gera espuma, mas não esquenta a bebida: se sai quente, a suspeita principal é refrigeração." },
+      { question: "Quanto tempo a chopeira leva para gelar depois de ligada?", answer: "Depende do modelo e da temperatura ambiente, mas o banco de gelo do pré-resfriador leva horas para se formar por completo. Ligar a chopeira só na hora de abrir o bar, em pleno verão, quase sempre resulta nas primeiras tiragens quentes. O ideal é ligar com antecedência, conforme o manual do equipamento." },
+      { question: "Posso limpar o condensador da chopeira sozinho?", answer: "A limpeza externa com pincel ou aspirador, com o equipamento desligado da tomada, é segura e ajuda muito, principalmente em quiosques com areia e maresia. Já abrir o compartimento do compressor, mexer em tubulação ou em gás refrigerante é serviço técnico." },
+      { question: "Vocês atendem chopeira de bar e restaurante na temporada?", answer: "Sim. A Santa Catarina Refrigeração atende chopeiras residenciais e comerciais em Navegantes, Penha, Balneário Piçarras, Itajaí, Balneário Camboriú e região pelo WhatsApp (47) 99224-5172, com garantia de 90 dias nos serviços executados." }
+    ],
+    contentHtml: `
+      <p><img src="/images/blog/chopeira-nao-gela-o-que-fazer.svg" alt="Técnico fazendo manutenção na unidade de refrigeração de chopeira em bar de praia — Santa Catarina Refrigeração, Navegantes SC" width="1200" height="675" loading="lazy" style="width:100%;height:auto;border-radius:16px" /></p>
+      <h2>Como a chopeira gela a bebida</h2>
+      <p>Na chopeira elétrica mais comum em bares, restaurantes e áreas gourmet, o chope passa por uma serpentina mergulhada em água gelada dentro do pré-resfriador. O sistema de refrigeração forma um banco de gelo ao redor dessa serpentina, e é esse gelo que resfria a bebida no caminho até a torre. Se o banco de gelo não se forma ou derrete ao longo do dia, o chope sai cada vez mais quente — e a espuma aumenta junto.</p>
+      <h2>Banco de gelo insuficiente e termostato</h2>
+      <p>Termostato desregulado, sensor com defeito ou sistema com baixo rendimento fazem o pré-resfriador não formar gelo suficiente para a demanda. Em dias de casa cheia no verão de Navegantes, Penha e Balneário Piçarras, a tiragem contínua derrete o banco mais rápido do que ele se refaz, e o problema aparece justamente no horário de pico. Ligar o equipamento com antecedência e não armazenar o barril em local quente são parte da solução operacional.</p>
+      <h2>Condensador sujo, abafado e maresia</h2>
+      <p>O condensador da chopeira costuma ficar embaixo do balcão, em espaço apertado e quente. Poeira, gordura de cozinha, areia e maresia formam uma manta sobre a serpentina externa que impede a troca de calor: o compressor trabalha sem parar, o consumo sobe e a refrigeração cai. É a mesma lógica da <a href="/blog/manutencao-preventiva-camara-fria">manutenção preventiva em refrigeração comercial</a>: limpeza periódica evita a parada no pior momento.</p>
+      <h2>Espuma demais: refrigeração ou regulagem?</h2>
+      <p>Nem toda espuma é defeito da chopeira. Pressão do cilindro de CO2 fora do ponto, mangueiras longas demais expostas ao calor e barril guardado quente também enchem o copo de espuma. A diferença prática: problema de regulagem espuma desde a primeira tiragem com a bebida gelada; problema de refrigeração piora ao longo do dia, com o chope visivelmente mais quente. Se a sua é uma <a href="/blog/cervejeira-nao-gela-o-que-fazer">cervejeira que não gela</a>, o diagnóstico é outro e temos um guia específico para ela.</p>
+      <h2>O que conferir com segurança</h2>
+      <p>Verifique se o pré-resfriador está ligado com antecedência suficiente, se há gelo formado na água do reservatório (com o equipamento desligado para qualquer abertura), se o condensador está limpo e com espaço para ventilar, e se o barril fica em local fresco. Não ajuste a pressão do CO2 no escuro nem abra o circuito de gás: regulagem errada mascara o defeito real e pode danificar o equipamento.</p>
+      <h2>Quando chamar a assistência técnica</h2>
+      <p>Chame o técnico se a chopeira não forma banco de gelo, se o compressor não desliga nunca, se há ruído ou cheiro de queimado, ou se o chope continua quente mesmo com o equipamento ligado há horas. A Santa Catarina Refrigeração faz <a href="/chopeiras">conserto de chopeiras</a> em domicílio e no local do comércio em Navegantes, Penha, Balneário Piçarras, Itajaí, Balneário Camboriú e região pelo WhatsApp (47) 99224-5172, com garantia de 90 dias nos serviços executados.</p>
+    `
+  },
+  {
     slug: "geladeira-vazando-agua-causas",
     title: "Geladeira vazando água: causas mais comuns e o que fazer",
     metaTitle: "Geladeira Vazando Água: Causas e O Que Fazer | SC Refrigeração",
