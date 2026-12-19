@@ -16,6 +16,84 @@ export interface BlogPost {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: "adega-climatizada-guia-completo",
+    title: "Adega climatizada: guia completo de temperatura, umidade e conservação do vinho",
+    metaTitle: "Adega Climatizada: Guia Completo | SC Refrigeração",
+    metaDescription: "Temperatura ideal por tipo de vinho, umidade, dual zone, onde instalar e como conservar garrafas por anos: o guia completo da adega climatizada, com manutenção em Navegantes e região.",
+    category: "Guias & Conservação",
+    datePublished: "2026-12-19",
+    dateModified: "2026-12-19",
+    readTime: "7 min de leitura",
+    author: "Equipe Técnica Santa Catarina Refrigeração",
+    excerpt: "Vinho guardado fora da temperatura e da umidade certas envelhece antes da hora. Este guia reúne os ajustes que realmente importam na adega climatizada — e os erros que mais vemos no litoral.",
+    takeaways: [
+      "Para guarda longa, a faixa clássica é 12 °C a 14 °C estáveis; variação constante prejudica mais que um grau a mais ou a menos.",
+      "Tintos encorpados são servidos a 16–18 °C, brancos a 8–12 °C e espumantes a 6–8 °C — adega dual zone resolve guarda e serviço no mesmo equipamento.",
+      "Umidade entre 50% e 70% mantém a rolha hidratada; ambiente seco demais resseca a cortiça e deixa o ar entrar na garrafa.",
+      "No litoral, maresia, calor da área gourmet e sol direto na porta de vidro são os vilões mais comuns da adega climatizada."
+    ],
+    faqs: [
+      { question: "Qual é a temperatura ideal da adega climatizada?", answer: "Para conservar vinhos por meses ou anos, ajuste entre 12 °C e 14 °C e priorize a estabilidade: oscilações frequentes de temperatura aceleram o envelhecimento. Se a adega é dual zone, use a zona fria para brancos e espumantes prontos para servir e a zona de guarda para os tintos." },
+      { question: "Adega termoelétrica (Peltier) ou com compressor: qual é melhor?", answer: "A termoelétrica é silenciosa e funciona bem em ambientes amenos e garrafas de giro rápido. No calor do litoral norte de SC, a adega com compressor mantém a temperatura com mais folga, principalmente em áreas gourmet quentes e modelos de maior capacidade." },
+      { question: "A adega pode ficar na área gourmet ou na varanda?", answer: "Pode, desde que não receba sol direto na porta de vidro e tenha ventilação ao redor das saídas de ar. Sol e calor externo forçam o sistema sem parar, aumentam o consumo e encurtam a vida útil. Embutida em marcenaria, a adega precisa das folgas de ventilação previstas no manual." },
+      { question: "Vocês fazem manutenção e conserto de adega climatizada?", answer: "Sim. A Santa Catarina Refrigeração faz conserto e manutenção de adegas climatizadas com compressor e termoelétricas em Navegantes, Penha, Balneário Piçarras, Itajaí, Balneário Camboriú e região pelo WhatsApp (47) 99224-5172, com garantia de 90 dias nos serviços executados." }
+    ],
+    contentHtml: `
+      <p><img src="/images/blog/adega-climatizada-guia-completo.svg" alt="Técnico conferindo a temperatura de adega climatizada cheia de garrafas em área gourmet no litoral — Santa Catarina Refrigeração, Navegantes SC" width="1200" height="675" loading="lazy" style="width:100%;height:auto;border-radius:16px" /></p>
+      <h2>Por que a adega climatizada existe</h2>
+      <p>Geladeira comum é fria e seca demais para o vinho: a temperatura de 3–5 °C e a vibração do liga-desliga prejudicam a evolução da bebida, e a falta de umidade resseca a rolha. A adega climatizada foi feita para o oposto: frio moderado e estável, umidade controlada, pouca vibração e vidro com proteção contra a luz. Quem guarda garrafas por meses ou anos em Navegantes, Penha e Balneário Piçarras sente a diferença na taça — e quem ignora os ajustes perde vinho bom sem perceber.</p>
+      <h2>Temperatura: guarda não é a mesma coisa que serviço</h2>
+      <p>A faixa clássica de guarda é 12 °C a 14 °C, estável. Já a temperatura de serviço muda por estilo: espumantes a 6–8 °C, brancos leves a 8–10 °C, brancos encorpados e rosés a 10–12 °C e tintos a 16–18 °C. É para isso que serve a adega dual zone: uma zona mantém a guarda e a outra deixa a garrafa do dia pronta para abrir. Em adega de zona única, guarde tudo na faixa de guarda e tire a garrafa com antecedência (ou resfrie rápido) na hora de servir. Se a sua <a href="/adega-climatizada-esquentando-vinhos">adega está esquentando os vinhos</a>, temos um guia específico de diagnóstico para esse sintoma.</p>
+      <h2>Umidade e rolha: o detalhe invisível</h2>
+      <p>Entre 50% e 70% de umidade, a rolha de cortiça fica hidratada e veda a garrafa. Abaixo disso, a cortiça resseca, encolhe e deixa o oxigênio entrar — o vinho oxida e vira vinagre com o tempo. Acima disso, o risco é mofo nos rótulos e na própria rolha. Adegas com compressor controlam melhor esse equilíbrio; nas termoelétricas, um recipiente com água no interior ajuda em ambientes muito secos com ar-condicionado ligado o dia todo.</p>
+      <h2>Onde instalar no litoral: maresia, sol e ventilação</h2>
+      <p>Três erros dominam as chamadas que atendemos no litoral norte catarinense. Primeiro: porta de vidro recebendo sol direto na varanda ou na área gourmet — o vidro vira estufa e o sistema não vence o calor. Segundo: adega embutida sem folga de ventilação na marcenaria, abafando o condensador. Terceiro: maresia oxidando contatos e a serpentina externa em casas de praia que ficam fechadas fora da temporada. Sombra, ventilação ao redor e limpeza periódica do condensador resolvem a maior parte dos casos antes de virar defeito.</p>
+      <h2>Organização e cuidados de rotina</h2>
+      <p>Guarde as garrafas deitadas (rolha sempre úmida), evite abrir a porta a todo instante em dia de festa e não lote além da capacidade nominal: o ar frio precisa circular entre as garrafas. Limpe o interior com pano úmido e nada de produto perfumado — odor passa para a rolha. Uma vez por ano, vale a revisão preventiva com medição de temperatura real dentro da adega, porque o número do display nem sempre é a temperatura das garrafas.</p>
+      <h2>Quando chamar a assistência técnica</h2>
+      <p>Chame o técnico se a temperatura não baixa até a faixa ajustada, se há oscilação grande entre dia e noite, se forma gelo ou água acumulada no fundo, ou se o compressor trabalha sem parar. A Santa Catarina Refrigeração faz <a href="/conserto-de-adega">conserto de adega climatizada</a> em domicílio em Navegantes, Penha, Balneário Piçarras, Itajaí, Balneário Camboriú e região pelo WhatsApp (47) 99224-5172, com garantia de 90 dias nos serviços executados.</p>
+    `
+  },
+  {
+    slug: "lava-e-seca-vazando-agua-causas",
+    title: "Lava e seca vazando água: onde o vazamento nasce e o que fazer na hora",
+    metaTitle: "Lava e Seca Vazando Água: Causas | SC Refrigeração",
+    metaDescription: "Água embaixo da lava e seca, vazando pela porta, pelo filtro ou por trás? Localize a origem do vazamento, saiba o que conferir com segurança e quando chamar assistência em Navegantes e região.",
+    category: "Diagnóstico & Dicas",
+    datePublished: "2026-12-19",
+    dateModified: "2026-12-19",
+    readTime: "6 min de leitura",
+    author: "Equipe Técnica Santa Catarina Refrigeração",
+    excerpt: "O ponto onde a água aparece conta onde o problema está: porta, filtro, mangueiras ou bomba. Aprenda a ler o vazamento da lava e seca antes que ele vire dano no piso.",
+    takeaways: [
+      "Água na frente, embaixo da porta, quase sempre é borracha de vedação suja, ressecada ou rasgada — ou excesso de sabão fazendo espuma vazar.",
+      "Vazamento ao escoar a água aponta para filtro da bomba solto/entupido, mangueira de drenagem furada ou bomba com vedação gasta.",
+      "Água atrás da máquina costuma ser mangueira de entrada frouxa ou com a vedação da torneira vencida.",
+      "Ao notar vazamento: feche o registro, tire da tomada e não rode outro ciclo até identificar a origem."
+    ],
+    faqs: [
+      { question: "Por que a lava e seca vaza pela porta?", answer: "As causas mais comuns são a borracha de vedação (guarnição) com sujeira acumulada nas dobras, ressecada ou rasgada, e o excesso de sabão, que gera espuma demais e escapa pela porta. Limpar as dobras da borracha e dosar o sabão resolve os casos leves; borracha rasgada precisa de troca." },
+      { question: "Vaza água só na hora de centrifugar: o que pode ser?", answer: "Vazamento que aparece na drenagem/centrifugação indica o caminho da saída de água: filtro da bomba mal rosqueado ou entupido, mangueira de drenagem furada ou solta, ou a própria bomba de drenagem com a vedação gasta. É também o quadro dos erros de drenagem que mostramos no guia de códigos de erro da lava e seca." },
+      { question: "Posso continuar usando a lava e seca vazando um pouco?", answer: "Não é recomendado. Água em contato com a parte elétrica e com o motor é risco de curto e de dano maior, além de estragar piso e móveis da lavanderia. Feche o registro, desligue da tomada, seque o local e identifique a origem antes do próximo ciclo." },
+      { question: "Vocês consertam lava e seca que está vazando?", answer: "Sim. A Santa Catarina Refrigeração faz conserto de lava e seca em domicílio em Navegantes, Penha, Balneário Piçarras, Itajaí, Balneário Camboriú e região pelo WhatsApp (47) 99224-5172, com garantia de 90 dias nos serviços executados." }
+    ],
+    contentHtml: `
+      <p><img src="/images/blog/lava-e-seca-vazando-agua-causas.svg" alt="Técnico inspecionando o filtro da bomba de lava e seca com água vazada no chão da lavanderia — Santa Catarina Refrigeração, Navegantes SC" width="1200" height="675" loading="lazy" style="width:100%;height:auto;border-radius:16px" /></p>
+      <h2>Primeiro passo: pare a máquina e localize a água</h2>
+      <p>Ao ver água no chão da lavanderia, feche o registro de entrada, desligue a lava e seca da tomada e seque ao redor. Depois observe: a água aparece na frente, embaixo da porta? Atrás da máquina? Só quando ela escoa ou centrifuga? Cada resposta aponta para um caminho diferente da água — enchimento, lavagem ou drenagem — e evita trocar peça no escuro.</p>
+      <h2>Vazamento pela porta: borracha e espuma</h2>
+      <p>A guarnição de borracha da porta acumula fiapos, moedas esquecidas e limo nas dobras, principalmente no clima úmido do litoral. Sujeira acumulada impede a vedação completa e a água escapa durante a lavagem. Limpe as dobras com pano úmido e confira se há rasgo ou ressecamento. A outra causa frequente é sabão demais (ou sabão comum em máquina que pede o de baixa espuma): a espuma sobe e vaza pela porta e pelo dispenser, parecendo defeito. Se a sua máquina também <a href="/blog/lava-e-seca-nao-seca-causas">não seca direito</a>, os dois sintomas podem ter a mesma raiz de manutenção atrasada.</p>
+      <h2>Vazamento na drenagem: filtro, mangueira e bomba</h2>
+      <p>Se a água surge quando a máquina escoa, o suspeito é o conjunto de drenagem: filtro da bomba (a portinhola na base frontal) mal rosqueado após a limpeza, entupido de fiapos, mangueira de saída furada ou com abraçadeira frouxa, e bomba de drenagem com vedação gasta. Limpar o filtro a cada poucos meses é manutenção básica — faça com a máquina desligada e um pano embaixo, porque sempre sai água residual. Os <a href="/blog/codigos-de-erro-lava-e-seca-lg-samsung">códigos de erro de drenagem (OE/5E)</a> costumam acompanhar esse quadro.</p>
+      <h2>Água atrás da máquina: entrada e conexões</h2>
+      <p>Poça atrás da lava e seca, mesmo com ela parada, aponta para a entrada de água: mangueira de admissão frouxa, vedação da rosca da torneira vencida ou mangueira ressecada. Em casas de praia de Navegantes, Penha e Balneário Piçarras que ficam fechadas, a borracha das conexões envelhece sem uso e o vazamento só aparece na primeira lavagem da temporada. Aperto e troca da vedação são simples, mas faça com o registro fechado.</p>
+      <h2>O que conferir com segurança</h2>
+      <p>Com a máquina desligada e o registro fechado, você pode: limpar as dobras da borracha da porta, limpar o filtro da bomba, conferir o aperto das mangueiras visíveis e revisar a dosagem do sabão. Não abra o gabinete, não mexa na bomba nem em chicotes elétricos com o piso molhado — esse é o limite seguro do faça-você-mesmo.</p>
+      <h2>Quando chamar a assistência técnica</h2>
+      <p>Chame o técnico se o vazamento continua após as conferências, se a borracha está rasgada, se há erro de drenagem no painel ou cheiro de queimado. A Santa Catarina Refrigeração faz <a href="/conserto-lava-e-seca-penha">conserto de lava e seca</a> em domicílio em Navegantes, Penha, Balneário Piçarras, Itajaí, Balneário Camboriú e região pelo WhatsApp (47) 99224-5172, com garantia de 90 dias nos serviços executados.</p>
+    `
+  },
+  {
     slug: "side-by-side-nao-gela-um-lado",
     title: "Side by Side não gela de um lado: por que só um compartimento perde o frio",
     metaTitle: "Side by Side Não Gela de Um Lado: Causas | SC Refrigeração",
