@@ -16,6 +16,86 @@ export interface BlogPost {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: "freezer-nao-congela-alimentos",
+    title: "Freezer não congela os alimentos: diagnóstico completo, do termostato ao gás",
+    metaTitle: "Freezer Não Congela os Alimentos: Causas | SC Refrigeração",
+    metaDescription: "Freezer ligado mas os alimentos estão moles e descongelando? Veja o diagnóstico completo: borracha, serpentina suja, ventilador, termostato e gás — e quando chamar assistência em Navegantes e região.",
+    category: "Diagnóstico & Dicas",
+    datePublished: "2026-12-22",
+    dateModified: "2026-12-22",
+    readTime: "7 min de leitura",
+    author: "Equipe Técnica Santa Catarina Refrigeração",
+    excerpt: "Freezer que não congela quase nunca morre de uma vez: ele dá sinais — gelo no fundo, motor que não desliga, alimento mole no meio. Este diagnóstico ordena as causas da mais simples à mais grave.",
+    takeaways: [
+      "Congelar de verdade pede −18 °C ou menos; entre −10 °C e −15 °C o alimento parece firme por fora, mas perde qualidade e segurança por dentro.",
+      "Borracha de vedação gasta e serpentina do condensador suja de poeira são as causas mais comuns de freezer que perdeu força no litoral.",
+      "Motor que trabalha sem desligar nunca, com o freezer fraco, indica o sistema lutando: vedação, ventilação ou falta de gás refrigerante.",
+      "Se o alimento já descongelou por completo e ficou horas em temperatura ambiente, a recomendação de segurança é descartar — não recongele."
+    ],
+    faqs: [
+      { question: "Qual é a temperatura certa do freezer?", answer: "O padrão seguro é −18 °C ou mais frio. Nessa faixa, o crescimento de microrganismos para e os alimentos conservam textura e sabor por meses. Muitos freezers domésticos permitem ajustar entre −16 °C e −24 °C; no verão do litoral, com abre e fecha frequente, ajuste para a faixa mais fria." },
+      { question: "Freezer não congela, mas o motor funciona: o que pode ser?", answer: "Com o motor rodando, as causas mais prováveis são borracha da porta sem vedação, condensador sujo ou coberto, ventilador interno parado (nos modelos frost free), excesso de gelo isolando o evaporador ou início de vazamento de gás refrigerante. A ordem do diagnóstico vai do mais simples ao mais técnico, como detalhamos no artigo." },
+      { question: "Posso recongelar alimento que descongelou no freezer fraco?", answer: "Se o alimento descongelou por completo e ficou acima de 5 °C por mais de 2 horas, a recomendação sanitária é descartar, principalmente carnes, frango, peixe e laticínios. Se ainda há cristais de gelo no centro e ele ficou sempre refrigerado, o recongelamento é aceitável, com alguma perda de textura." },
+      { question: "Vocês consertam freezer que não congela?", answer: "Sim. A Santa Catarina Refrigeração faz conserto de freezer vertical e horizontal em domicílio em Navegantes, Penha, Balneário Piçarras, Itajaí, Balneário Camboriú e região pelo WhatsApp (47) 99224-5172, com garantia de 90 dias nos serviços executados." }
+    ],
+    contentHtml: `
+      <p><img src="/images/blog/freezer-nao-congela-alimentos.svg" alt="Técnico medindo com termômetro digital a temperatura de freezer vertical com alimentos amolecendo — Santa Catarina Refrigeração, Navegantes SC" width="1200" height="675" loading="lazy" style="width:100%;height:auto;border-radius:16px" /></p>
+      <h2>O primeiro teste: quanto está marcando aí dentro?</h2>
+      <p>Antes de qualquer teoria, meça. Um termômetro de cozinha deixado 2 horas no meio do freezer diz a verdade que o botão de ajuste não diz: o congelamento seguro acontece a −18 °C ou menos. Se a leitura fica entre −8 °C e −14 °C, o freezer está "meio frio": forma uma casquinha de gelo no alimento, mas não congela o centro — é o quadro clássico de quem percebe a carne mole e o sorvete pastoso. Com a medida em mãos, o diagnóstico abaixo fica muito mais rápido. Se o seu equipamento é horizontal e a dúvida é de uso, veja também o comparativo <a href="/blog/freezer-horizontal-ou-vertical-qual-escolher">freezer horizontal ou vertical</a>.</p>
+      <h2>Causa 1: borracha da porta não veda mais</h2>
+      <p>É a campeã no litoral. A borracha (guarnição) resseca com o calor, deforma com o peso da porta e acumula sujeira nas dobras; o ar quente e úmido de Navegantes entra sem parar, forma gelo nas paredes e o sistema não vence a carga. Teste da folha de papel: feche a porta sobre uma folha e puxe — se ela sair sem resistência em vários pontos, a vedação acabou. Limpeza das dobras resolve os casos leves; borracha deformada ou rasgada precisa de troca.</p>
+      <h2>Causa 2: condensador sujo e freezer encostado na parede</h2>
+      <p>O condensador — a grade preta atrás ou embaixo do freezer — precisa jogar o calor para fora. Coberto de poeira, gordura de cozinha e pelos de pet, ele perde a troca térmica e o frio interno cai junto. O mesmo acontece quando o freezer fica colado na parede ou dentro de marcenaria sem respiro. Afastar 10 cm da parede e limpar a grade com escova macia (equipamento desligado) é manutenção que devolve força a muito freezer "condenado".</p>
+      <h2>Causa 3: ventilador interno e excesso de gelo (frost free)</h2>
+      <p>Nos modelos frost free, quem distribui o frio é um ventilador interno. Se ele para — por defeito ou travado pelo gelo — o freezer gela embaixo e fica morno em cima. Já o acúmulo de gelo no evaporador, por falha do sistema de degelo (resistência, sensor ou timer), isola a serpentina e o ar frio não circula: o sintoma é gelo demais num canto e frio de menos no resto. Desligar por 24 horas com a porta aberta confirma a suspeita (o freezer volta forte por alguns dias e piora de novo), mas a correção é técnica.</p>
+      <h2>Causa 4: termostato, compressor e gás refrigerante</h2>
+      <p>Termostato desregulado desliga o compressor antes da hora; compressor cansado não comprime como deveria; e vazamento lento de gás refrigerante faz o freezer perder força semana a semana, com o motor trabalhando sem parar. Esses três itens exigem instrumento e técnico: medir pressão, testar o termostato e localizar vazamento não é serviço de tentativa. É o mesmo raciocínio que aplicamos quando a <a href="/blog/geladeira-nao-gela-7-causas">geladeira não gela</a>: sintoma parecido, diagnóstico ordenado.</p>
+      <h2>E os alimentos, dá para salvar?</h2>
+      <p>Enquanto o freezer ficou fraco, use o critério da temperatura: alimentos que permaneceram com cristais de gelo e abaixo de 5 °C podem ser consumidos ou recongelados com segurança razoável; os que descongelaram por completo e ficaram horas mornos devem ser descartados, principalmente carnes e frutos do mar — tão comuns nas casas de praia de Penha e Balneário Piçarras. Na dúvida entre economia e saúde, descarte. E se a queda de frio foi por falta de energia, o guia <a href="/blog/geladeira-sem-energia-quanto-tempo-alimentos">quanto tempo os alimentos aguentam sem energia</a> traz os prazos por tipo de alimento.</p>
+      <h2>Quando chamar a assistência técnica</h2>
+      <p>Chame o técnico se, depois de limpar o condensador, conferir a borracha e ajustar o termostato para o máximo, a temperatura não chegar a −18 °C em 24 horas; se o motor nunca desliga; ou se há gelo localizado e barulho de ventilador raspando. A Santa Catarina Refrigeração faz <a href="/conserto-de-freezer">conserto de freezer</a> em domicílio em Navegantes, Penha, Balneário Piçarras, Itajaí, Balneário Camboriú e região pelo WhatsApp (47) 99224-5172, com garantia de 90 dias nos serviços executados.</p>
+    `
+  },
+  {
+    slug: "geladeira-com-cheiro-ruim-causas",
+    title: "Geladeira com cheiro ruim: de onde vem o odor e como eliminar de vez",
+    metaTitle: "Geladeira com Cheiro Ruim: Causas | SC Refrigeração",
+    metaDescription: "Cheiro ruim na geladeira que volta mesmo depois de limpar? Veja as causas reais: dreno entupido, bandeja de degelo, borracha com limo e alimento esquecido — e a limpeza segura que resolve, em Navegantes e região.",
+    category: "Diagnóstico & Dicas",
+    datePublished: "2026-12-22",
+    dateModified: "2026-12-22",
+    readTime: "6 min de leitura",
+    author: "Equipe Técnica Santa Catarina Refrigeração",
+    excerpt: "Bicarbonato disfarça, mas não resolve: cheiro que volta tem endereço certo dentro da geladeira. Aprenda a encontrar a origem — dreno, bandeja, borracha ou alimento — e eliminar o odor na causa.",
+    takeaways: [
+      "O cheiro que volta dias depois da limpeza quase sempre está no dreno entupido ou na bandeja de degelo sobre o compressor, fora do alcance da limpeza comum.",
+      "A borracha da porta, com limo nas dobras, é o segundo esconderijo clássico do odor em geladeiras do litoral úmido.",
+      "Alimento mal vedado contamina os outros pelo ar frio que circula: pote destampado de peixe ou cebola impregna a geladeira inteira em horas.",
+      "Nunca use água sanitária pura nem produtos perfumados no interior: o odor químico passa para os alimentos; a limpeza certa é água morna com bicarbonato."
+    ],
+    faqs: [
+      { question: "Por que o cheiro da geladeira volta depois de limpar?", answer: "Porque a origem costuma estar fora das prateleiras: a água do degelo desce por um dreno interno até uma bandeja sobre o compressor; se o dreno entope ou a bandeja acumula água suja, o mofo e as bactérias geram odor contínuo que a limpeza interna não alcança. Borracha da porta com limo nas dobras é a outra causa frequente da volta do cheiro." },
+      { question: "Bicarbonato de sódio tira o cheiro da geladeira?", answer: "O bicarbonato absorve odores do ar e ajuda depois que a causa foi removida, mas não elimina a fonte. A sequência que funciona é: encontrar e limpar a origem (dreno, bandeja, borracha, alimento estragado), higienizar o interior com água morna e bicarbonato e só então manter um potinho aberto como manutenção do ar interno." },
+      { question: "Cheiro de queimado na geladeira é perigoso?", answer: "Cheiro de plástico ou fio queimado não é odor de alimento: pode indicar ventilador travando, resistência de degelo com problema ou fiação superaquecendo. Desligue a geladeira da tomada e chame a assistência técnica antes de usar de novo — esse é o único cheiro que pede urgência imediata." },
+      { question: "Vocês fazem limpeza técnica e conserto de geladeira com mau cheiro?", answer: "Sim. A Santa Catarina Refrigeração investiga a origem do odor, desentope o dreno, higieniza a bandeja de degelo e conserta o que estiver por trás do problema em Navegantes, Penha, Balneário Piçarras, Itajaí, Balneário Camboriú e região pelo WhatsApp (47) 99224-5172, com garantia de 90 dias nos serviços executados." }
+    ],
+    contentHtml: `
+      <p><img src="/images/blog/geladeira-com-cheiro-ruim-causas.svg" alt="Técnico inspecionando prateleiras e borracha da porta de geladeira inox aberta em busca da origem do mau cheiro — Santa Catarina Refrigeração, Navegantes SC" width="1200" height="675" loading="lazy" style="width:100%;height:auto;border-radius:16px" /></p>
+      <h2>Cheiro tem endereço: comece pela investigação</h2>
+      <p>Abra a geladeira e cheire por zonas: o odor é mais forte embaixo das gavetas de legumes, perto do fundo ou ao abrir o freezer? Alimento estragado cheira onde está; já o cheiro "de geladeira velha", que impregna tudo por igual, vem da circulação de ar passando por uma fonte escondida. Essa diferença decide o conserto: tirar um pote esquecido resolve o primeiro caso; o segundo pede a caça ao dreno, à bandeja e à borracha que detalhamos abaixo. Em casas de praia que ficaram fechadas fora da temporada, os dois casos se somam — tratamos disso no guia de <a href="/blog/geladeira-casa-de-praia-cuidados-fora-de-temporada">cuidados com a geladeira da casa de praia</a>.</p>
+      <h2>Causa 1: alimento esquecido e pote sem tampa</h2>
+      <p>A mais comum e a mais simples: o fundo da gaveta guarda a cebola que apodreceu, o pote de peixe da semana passada ou o leite que vazou e secou sob a gaveta. Como o ar frio circula por todo o interior, um único alimento forte contamina manteiga, queijo e até a água. Esvazie por completo, confira item por item (inclusive os fundos das gavetas) e guarde tudo em potes vedados — essa organização também evita o problema de <a href="/blog/geladeira-vazando-agua-causas">geladeira vazando água</a>, porque muito vazamento interno começa em dreno obstruído por resto de alimento.</p>
+      <h2>Causa 2: dreno entupido e bandeja de degelo suja</h2>
+      <p>A água do degelo automático escorre por um furinho no fundo interno da geladeira (o dreno) até uma bandeja sobre o compressor, onde evapora com o calor do motor. Quando o dreno entope com resto de alimento e limo, a água suja fica represada e apodrece dentro do gabinete — cheiro contínuo que nenhuma limpeza de prateleira alcança. Desentupir o dreno com cuidado e higienizar a bandeja (acesso pela parte traseira, com a geladeira desligada) é serviço técnico rápido e é a correção definitiva na maioria dos casos de "limpei tudo e o cheiro voltou".</p>
+      <h2>Causa 3: borracha da porta com limo</h2>
+      <p>As dobras da borracha de vedação juntam umidade e resto orgânico; no clima de Navegantes, Penha e Balneário Piçarras, o limo preto aparece rápido e cheira a mofo toda vez que a porta abre. Limpe as dobras com pano umedecido em água morna com bicarbonato, abrindo cada dobra com os dedos. Se a borracha estiver rasgada ou não vedar mais, além do cheiro ela deixa o ar quente entrar — e aí o problema vira consumo de energia e frio fraco, como mostramos no diagnóstico de freezer que não congela.</p>
+      <h2>A limpeza que funciona (e o que nunca usar)</h2>
+      <p>Com a geladeira desligada e vazia: retire prateleiras e gavetas, lave-as na pia com detergente neutro e seque bem; no interior, passe pano com água morna e 1 colher de bicarbonato por litro, incluindo o furo do dreno e as dobras da borracha; monte tudo seco e só religue depois. Nunca use água sanitária pura, desengordurante ou produto perfumado no interior — o resíduo químico migra para os alimentos. Carvão ativado ou bicarbonato aberto ajudam a manter o ar neutro depois da limpeza, como manutenção, não como solução.</p>
+      <h2>Quando o cheiro é sinal de defeito</h2>
+      <p>Chame o técnico se o odor volta em poucos dias após a limpeza completa (fonte escondida ativa), se há água acumulada sob as gavetas, ou se o cheiro é de queimado — esse último caso pede desligar da tomada na hora. A Santa Catarina Refrigeração faz <a href="/conserto-de-geladeira">conserto de geladeira</a> em domicílio em Navegantes, Penha, Balneário Piçarras, Itajaí, Balneário Camboriú e região pelo WhatsApp (47) 99224-5172, com garantia de 90 dias nos serviços executados.</p>
+    `
+  },
+  {
     slug: "adega-climatizada-guia-completo",
     title: "Adega climatizada: guia completo de temperatura, umidade e conservação do vinho",
     metaTitle: "Adega Climatizada: Guia Completo | SC Refrigeração",
