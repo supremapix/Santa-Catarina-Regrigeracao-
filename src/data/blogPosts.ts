@@ -16,6 +16,84 @@ export interface BlogPost {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: "camara-fria-temperatura-alta",
+    title: "Câmara fria com temperatura alta: o que fazer na hora no mercado ou restaurante",
+    metaTitle: "Câmara Fria com Temperatura Alta: O Que Fazer | SC Refrigeração",
+    metaDescription: "Câmara fria do mercado ou restaurante subindo de temperatura? Veja as verificações imediatas, as causas mais comuns — porta, cortina, evaporador com gelo e condensador sujo — e quando chamar assistência urgente em Navegantes e região.",
+    category: "Refrigeração Comercial",
+    datePublished: "2026-12-24",
+    dateModified: "2026-12-24",
+    readTime: "7 min de leitura",
+    author: "Equipe Técnica Santa Catarina Refrigeração",
+    excerpt: "Temperatura subindo na câmara fria é emergência com relógio: cada hora conta para o estoque. Este guia ordena o que conferir nos primeiros minutos e as causas técnicas mais comuns em mercados e restaurantes.",
+    takeaways: [
+      "Anote a temperatura e a hora em que percebeu a alta: essa informação acelera o diagnóstico do técnico e ajuda a decidir o destino do estoque.",
+      "Porta mal fechada, cortina de PVC aberta ou danificada e excesso de abre e fecha no horário de pico são as causas operacionais mais comuns.",
+      "Evaporador coberto de gelo e condensador sujo fazem a câmara perder força aos poucos, até o dia em que ela não vence mais o calor.",
+      "Não desligue e religue repetidamente nem force o compressor: se a temperatura não baixa em 1 a 2 horas após as verificações, chame a assistência."
+    ],
+    faqs: [
+      { question: "Qual é a temperatura certa de uma câmara fria de mercado ou restaurante?", answer: "Depende do produto: câmaras de resfriados trabalham em geral entre 0 °C e 5 °C e câmaras de congelados a −18 °C ou mais frio. O importante é manter a faixa prevista para o alimento armazenado e registrar a temperatura; alta sustentada acima da faixa coloca o estoque em risco sanitário." },
+      { question: "Câmara fria subindo de temperatura: o que conferir primeiro?", answer: "Confira se a porta está totalmente fechada e vedando, se a cortina interna está no lugar, se houve queda de energia recente, se o evaporador está coberto de gelo e se nada está bloqueando a saída de ar frio. Evite abrir a porta repetidamente para olhar — cada abertura joga calor para dentro." },
+      { question: "Posso salvar os alimentos se a câmara ficou quente por horas?", answer: "Use o critério da temperatura e do tempo: perecíveis que ficaram acima de 5 °C por muitas horas, principalmente carnes, frios, laticínios e frutos do mar, devem ser avaliados com rigor e, na dúvida, descartados. Não recongele produto que descongelou por completo. A decisão final deve seguir as normas sanitárias do seu estabelecimento." },
+      { question: "Vocês atendem câmara fria comercial com urgência?", answer: "Sim. A Santa Catarina Refrigeração faz conserto e manutenção de câmara fria comercial em Navegantes, Penha, Balneário Piçarras, Itajaí, Balneário Camboriú e região pelo WhatsApp (47) 99224-5172, com garantia de 90 dias nos serviços executados." }
+    ],
+    contentHtml: `
+      <p><img src="/images/blog/camara-fria-temperatura-alta.svg" alt="Técnico verificando com termômetro digital a temperatura alta de câmara fria comercial com prateleiras de alimentos — Santa Catarina Refrigeração, Navegantes SC" width="1200" height="675" loading="lazy" style="width:100%;height:auto;border-radius:16px" /></p>
+      <h2>Primeiros minutos: proteja o estoque e anote tudo</h2>
+      <p>Temperatura alta em câmara fria de mercado, açougue, padaria ou restaurante não é só um defeito — é uma corrida contra o relógio do estoque. Faça três coisas de imediato: mantenha a porta fechada o máximo possível, anote a temperatura atual e a hora, e avise a equipe para não guardar produto quente recém-preparado dentro da câmara, porque ele eleva a temperatura de tudo ao redor. Se houver outra câmara ou freezer com espaço e temperatura correta, transfira os itens mais sensíveis primeiro: carnes, frios, laticínios e frutos do mar.</p>
+      <h2>Causa operacional 1: porta, vedação e cortina</h2>
+      <p>É a causa mais frequente no dia a dia comercial. Borracha de vedação rasgada ou deformada, dobradiça cansada que deixa a porta entreaberta e cortina de PVC faltando ou enrolada permitem a entrada contínua do ar quente e úmido do litoral. No horário de pico, com dezenas de aberturas por hora, uma vedação ruim derruba qualquer câmara. Passe a mão ao redor da porta fechada: se sentir ar frio escapando, achou parte do problema. Veja também o guia de <a href="/blog/manutencao-preventiva-camara-fria">manutenção preventiva de câmara fria</a>, que inclui a revisão programada dessas vedações.</p>
+      <h2>Causa operacional 2: circulação de ar bloqueada e carga excessiva</h2>
+      <p>Caixas empilhadas encostadas no evaporador ou cobrindo a saída de ar frio impedem a circulação: a câmara gela num canto e fica quente no outro. O mesmo vale para estoque acima da linha de carga e produtos ainda quentes guardados direto. Reorganizar a carga, afastar caixas do evaporador e respeitar o respiro do equipamento devolve parte da força na hora — e é verificação que a própria equipe faz sem ferramenta.</p>
+      <h2>Causa técnica 1: evaporador coberto de gelo</h2>
+      <p>Quando o sistema de degelo falha — resistência, sensor ou timer — o gelo toma o evaporador e isola a serpentina: o ventilador gira, mas o ar não troca calor. O sintoma é gelo visível em bloco na parede interna e temperatura subindo dia após dia. Desligar para degelar pode recuperar a operação por algumas horas em emergência, mas sem corrigir a causa o gelo volta. É um dos quadros que detalhamos também em <a href="/blog/camara-fria-nao-gela-causas">câmara fria não gela: causas</a>.</p>
+      <h2>Causa técnica 2: condensador sujo, ventilador e gás</h2>
+      <p>O condensador de equipamentos comerciais acumula poeira, gordura e papelão do estoque; sem dissipar calor, o sistema perde rendimento exatamente nos dias mais quentes. Ventilador do condensador ou do evaporador parado, compressor trabalhando sem parar e vazamento lento de gás refrigerante completam o quadro técnico. Esses itens exigem técnico com instrumentos: medir pressões, testar ventiladores e localizar vazamento não se resolve por tentativa — e insistir com o compressor forçando pode transformar um reparo em troca de compressor.</p>
+      <h2>Quando vira urgência e o que dizer ao técnico</h2>
+      <p>Se, feitas as verificações de porta, cortina, carga e gelo visível, a temperatura não começar a baixar em 1 a 2 horas — ou se continuar subindo — trate como urgência e chame a assistência informando: temperatura atual, temperatura normal de trabalho, horário em que percebeu, tipo de produto armazenado e qualquer ruído ou gelo anormal. A Santa Catarina Refrigeração faz <a href="/conserto-de-camara-fria/">conserto de câmara fria</a> em Navegantes, Penha, Balneário Piçarras, Itajaí, Balneário Camboriú e região pelo WhatsApp (47) 99224-5172, com garantia de 90 dias nos serviços executados. Para não chegar à emergência, o roteiro de <a href="/blog/quando-fazer-manutencao-preventiva-camara-fria">quando fazer manutenção preventiva</a> ajuda a programar as revisões.</p>
+    `
+  },
+  {
+    slug: "geladeira-frost-free-formando-gelo",
+    title: "Geladeira frost free formando gelo no freezer: por que acontece e como resolver",
+    metaTitle: "Frost Free Formando Gelo no Freezer: Causas | SC Refrigeração",
+    metaDescription: "Frost free não deveria formar gelo — se o freezer está com placa de gelo, duto congelado ou gaveta travada, veja as causas: borracha, dreno, resistência e sensor de degelo, e quando chamar assistência em Navegantes e região.",
+    category: "Diagnóstico & Dicas",
+    datePublished: "2026-12-24",
+    dateModified: "2026-12-24",
+    readTime: "7 min de leitura",
+    author: "Equipe Técnica Santa Catarina Refrigeração",
+    excerpt: "Frost free formando gelo é contradição com endereço certo: quase sempre o sistema de degelo ou a vedação da porta falhou. Entenda o ciclo, identifique a causa pelo local do gelo e saiba o que é paliativo e o que é conserto.",
+    takeaways: [
+      "O gelo aparece onde o problema está: placa no fundo do freezer indica degelo falhando; gelo na porta e nas gavetas indica ar úmido entrando pela borracha.",
+      "Desligar 24 horas com as portas abertas degela e confirma a suspeita, mas é paliativo: se a causa é resistência, sensor ou timer, o gelo volta em dias ou semanas.",
+      "Dreno de degelo entupido congela a água que deveria escoar e transforma o fundo do freezer numa pista de gelo.",
+      "Nunca remova gelo com faca ou objeto pontiagudo: furar a tubulação interna transforma um conserto simples em perda do equipamento."
+    ],
+    faqs: [
+      { question: "Frost free pode formar gelo normalmente?", answer: "Não. O sistema frost free degela automaticamente o evaporador várias vezes ao dia, então acúmulo visível de gelo no freezer — placa no fundo, dutos congelados ou gavetas travadas — indica falha: vedação da porta, dreno entupido ou componente do degelo (resistência, sensor ou timer) com defeito." },
+      { question: "Desligar a geladeira por 24 horas resolve o gelo do frost free?", answer: "Resolve o gelo acumulado, não a causa. Se depois do degelo completo a geladeira volta a gelar bem por alguns dias e o gelo retorna, isso confirma que o ciclo de degelo automático não está funcionando e o conserto é técnico. Use o degelo manual como emergência, não como solução definitiva." },
+      { question: "Por que forma gelo só em volta da porta do freezer?", answer: "Gelo concentrado perto da porta, com aspecto de neve fofa, é típico de ar quente e úmido entrando pela borracha de vedação gasta, deformada ou suja nas dobras — muito comum no litoral. Limpeza das dobras resolve os casos leves; borracha que não veda mais precisa de troca." },
+      { question: "Vocês consertam frost free formando gelo?", answer: "Sim. A Santa Catarina Refrigeração diagnostica e conserta o sistema de degelo, o dreno e a vedação de geladeiras frost free em domicílio em Navegantes, Penha, Balneário Piçarras, Itajaí, Balneário Camboriú e região pelo WhatsApp (47) 99224-5172, com garantia de 90 dias nos serviços executados." }
+    ],
+    contentHtml: `
+      <p><img src="/images/blog/geladeira-frost-free-formando-gelo.svg" alt="Freezer de geladeira frost free aberto com placa de gelo e geada excessiva sobre os alimentos — Santa Catarina Refrigeração, Navegantes SC" width="1200" height="675" loading="lazy" style="width:100%;height:auto;border-radius:16px" /></p>
+      <h2>Como o frost free deveria funcionar</h2>
+      <p>No frost free, o frio é produzido num evaporador escondido atrás da parede interna do freezer e distribuído por um ventilador. Como esse evaporador acumula geada ao trabalhar, a geladeira faz pausas programadas: uma resistência aquece o evaporador, a geada derrete, a água escorre por um dreno até a bandeja sobre o compressor e evapora. Quando qualquer elo dessa cadeia falha — resistência, sensor de degelo, timer ou placa, dreno ou vedação — o gelo aparece onde não devia. Entender o ciclo ajuda a localizar a causa pelo tipo de gelo, como mostramos abaixo. Se a dúvida é entre sistemas, veja o comparativo <a href="/blog/frost-free-vs-degelo-manual">frost free ou degelo manual</a>.</p>
+      <h2>Gelo em placa no fundo ou na parede do freezer: degelo falhando</h2>
+      <p>É o quadro clássico: uma placa dura de gelo cresce no fundo ou na parede traseira interna, o ventilador pode começar a raspar no gelo fazendo barulho, e a parte de baixo da geladeira perde frio porque o ar não circula. As causas prováveis são resistência de degelo queimada, sensor de degelo fora de medida ou timer/placa que não inicia o ciclo. O teste caseiro é o degelo completo de 24 horas com as portas abertas: se o problema some por dias e volta igual, o diagnóstico está confirmado — e a correção é a troca do componente defeituoso, medida com instrumento pelo técnico.</p>
+      <h2>Gelo fofo perto da porta e nas gavetas: ar úmido entrando</h2>
+      <p>Geada branca e fofa concentrada perto da abertura, nas bordas das gavetas e nos alimentos próximos da porta tem outra origem: ar quente e úmido entrando sem parar. Em Navegantes, Penha e Balneário Piçarras, a umidade do litoral acelera o processo. As causas são borracha de vedação ressecada, deformada ou com limo nas dobras, porta desalinhada ou o hábito de manter a porta aberta por muito tempo organizando compras. Limpe as dobras da borracha, faça o teste da folha de papel em vários pontos do fechamento e observe: borracha que não segura a folha não veda mais. O mesmo sintoma aparece no diagnóstico de <a href="/blog/freezer-nao-congela-alimentos">freezer que não congela os alimentos</a>.</p>
+      <h2>Dreno de degelo entupido: gelo e água onde não devia</h2>
+      <p>Se a água do degelo não escoa pelo dreno — entupido por resto de alimento e limo — ela congela no caminho, forma lâmina de gelo no fundo do freezer e pode vazar para dentro do gabinete. É causa frequente de gelo acompanhado de água sob as gavetas da parte de baixo, quadro parecido com o de <a href="/blog/geladeira-vazando-agua-causas">geladeira vazando água</a>. Desentupir o dreno é serviço técnico rápido, feito com a geladeira desligada e sem forçar objetos pelo canal.</p>
+      <h2>O que fazer — e o que nunca fazer</h2>
+      <p>Faça: desligue da tomada, esvazie o freezer guardando os perecíveis em caixa térmica, deixe as portas abertas por 24 horas com panos para a água, e religue observando por alguns dias se o gelo retorna. Nunca faça: picar o gelo com faca, chave de fenda ou secador muito próximo das paredes — a tubulação interna é fina e um furo libera o gás e pode condenar o equipamento; também não jogue água quente sobre o evaporador. Paliativo bom é o degelo completo; conserto é corrigir a causa.</p>
+      <h2>Quando chamar a assistência técnica</h2>
+      <p>Chame o técnico se o gelo voltar em até 2 ou 3 semanas após o degelo completo, se o ventilador fizer barulho de raspagem, se a parte de baixo parar de gelar ou se houver gelo e água ao mesmo tempo. A Santa Catarina Refrigeração faz <a href="/conserto-de-geladeira">conserto de geladeira</a> frost free em domicílio em Navegantes, Penha, Balneário Piçarras, Itajaí, Balneário Camboriú e região pelo WhatsApp (47) 99224-5172, com garantia de 90 dias nos serviços executados.</p>
+    `
+  },
+  {
     slug: "freezer-nao-congela-alimentos",
     title: "Freezer não congela os alimentos: diagnóstico completo, do termostato ao gás",
     metaTitle: "Freezer Não Congela os Alimentos: Causas | SC Refrigeração",
