@@ -16,6 +16,84 @@ export interface BlogPost {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: "balcao-frigorifico-nao-gela",
+    title: "Balcão frigorífico não gela: causas em açougues, mercados e padarias",
+    metaTitle: "Balcão Frigorífico Não Gela: Causas e Conserto | SC Refrigeração",
+    metaDescription: "Balcão frigorífico do açougue, mercado ou padaria não está gelando? Veja as causas mais comuns — vidro e cortina de ar, condensador sujo, ventilador parado e gás baixo — e quando chamar assistência em Navegantes e região.",
+    category: "Refrigeração Comercial",
+    datePublished: "2026-12-26",
+    dateModified: "2026-12-26",
+    readTime: "7 min de leitura",
+    author: "Equipe Técnica Santa Catarina Refrigeração",
+    excerpt: "Balcão frigorífico que não gela coloca frios, carnes e laticínios em risco e derruba a venda na hora. Este guia separa o que a equipe confere em minutos do que é defeito técnico, na ordem certa de diagnóstico.",
+    takeaways: [
+      "Anote a temperatura do balcão e confira o termômetro: parte dos casos é leitura errada ou sensor fora do lugar, não falta de frio.",
+      "Cortina de ar obstruída por produtos acima da linha de carga e vidro aberto por muito tempo derrubam a temperatura do expositor.",
+      "Condensador sujo de poeira e gordura é a causa técnica mais comum em balcões de açougue e padaria — o equipamento perde força aos poucos.",
+      "Produto perecível acima da faixa segura por horas deve ser avaliado com rigor; não force o compressor ligando e desligando o balcão."
+    ],
+    faqs: [
+      { question: "Qual é a temperatura certa do balcão frigorífico?", answer: "Balcões de resfriados trabalham em geral entre 0 °C e 5 °C, conforme o produto exposto — carnes, frios e laticínios pedem a faixa mais baixa. O termômetro do expositor deve ficar visível e a temperatura registrada na rotina do estabelecimento, como exigem as normas sanitárias." },
+      { question: "Balcão frigorífico não gela: o que conferir primeiro?", answer: "Confira se o termômetro marca a temperatura real (compare com outro termômetro), se os produtos estão abaixo da linha de carga sem bloquear a saída da cortina de ar, se o vidro está fechando por completo e se a grade do condensador não está coberta de poeira, papelão ou sacolas." },
+      { question: "Limpar o condensador resolve balcão que gela pouco?", answer: "Em muitos casos, sim: o condensador coberto de poeira e gordura não dissipa o calor e o sistema perde rendimento, principalmente nos dias quentes. A limpeza deve ser feita com o equipamento desligado e sem molhar partes elétricas; se a temperatura não normalizar depois, a causa é outra e precisa de técnico." },
+      { question: "Vocês consertam balcão frigorífico comercial?", answer: "Sim. A Santa Catarina Refrigeração faz conserto e manutenção de balcão frigorífico e expositor refrigerado em Navegantes, Penha, Balneário Piçarras, Itajaí, Balneário Camboriú e região pelo WhatsApp (47) 99224-5172, com garantia de 90 dias nos serviços executados." }
+    ],
+    contentHtml: `
+      <p><img src="/images/blog/balcao-frigorifico-nao-gela.svg" alt="Técnico medindo com termômetro digital a temperatura de balcão frigorífico de açougue que não gela — Santa Catarina Refrigeração, Navegantes SC" width="1200" height="675" loading="lazy" style="width:100%;height:auto;border-radius:16px" /></p>
+      <h2>Primeiro passo: confirme a temperatura de verdade</h2>
+      <p>Antes de mexer no equipamento, confirme a leitura. Termômetro do expositor com sensor solto ou encostado na saída de ar frio marca menos do que a temperatura real dos produtos — e o contrário também acontece. Compare com um segundo termômetro deixado alguns minutos entre os produtos. Anote o valor e o horário: essa informação orienta o técnico e ajuda a decidir o destino dos perecíveis. Se o balcão tem mercadoria sensível e a temperatura está acima da faixa, transfira o que for possível para a câmara fria, como no roteiro de <a href="/blog/camara-fria-temperatura-alta">câmara fria com temperatura alta</a>.</p>
+      <h2>Causa operacional 1: cortina de ar bloqueada e linha de carga</h2>
+      <p>O balcão expositor mantém o frio por uma cortina de ar que circula sobre os produtos. Bandejas empilhadas acima da linha de carga, embalagens cobrindo a grelha de retorno ou o vidro mantido aberto em horário de pico quebram essa cortina: o frio escapa e o ar quente da loja entra. Reorganizar a exposição, respeitar a linha de carga e manter o vidro fechado fora do atendimento devolve parte da temperatura na hora, sem ferramenta nenhuma.</p>
+      <h2>Causa operacional 2: ambiente quente e condensador sufocado</h2>
+      <p>Balcão instalado colado na parede, com a grade do condensador encostada em caixas e sacolas, trabalha sufocado. Em açougues e padarias, some-se a isso o calor do ambiente e a poeira de farinha e serragem de osso no ar: o condensador vira um cobertor. Afastar obstáculos da grade, garantir respiro ao redor do motor e incluir a limpeza do condensador na rotina são medidas simples que evitam a maioria das perdas graduais de rendimento — parte da <a href="/blog/manutencao-preventiva-camara-fria">manutenção preventiva</a> que recomendamos para todo o frio comercial.</p>
+      <h2>Causa técnica 1: ventilador parado e evaporador com gelo</h2>
+      <p>Ventilador do evaporador parado faz o balcão gelar num canto só; ventilador do condensador parado faz a temperatura subir em todo o expositor e o compressor trabalhar sem descanso. Já o evaporador coberto de gelo — por falha do degelo ou infiltração de ar úmido — isola a serpentina e o ar não troca calor. Gelo visível em bloco dentro do balcão é sinal de que a causa não é operacional: precisa de diagnóstico técnico, como detalhamos em <a href="/blog/problemas-comuns-refrigeracao-comercial">problemas comuns em refrigeração comercial</a>.</p>
+      <h2>Causa técnica 2: gás baixo, compressor cansado e parte elétrica</h2>
+      <p>Vazamento lento de gás refrigerante faz o balcão perder força semana após semana, até não vencer mais o calor do dia. Compressor com válvula cansada, capacitor fraco e termostato ou controlador desregulado completam o quadro. Esses itens se confirmam com instrumentos — pressão do sistema, corrente do compressor, teste dos componentes — e não por tentativa: trocar peça no escuro costuma sair mais caro que o diagnóstico certo.</p>
+      <h2>Quando chamar a assistência e o que informar</h2>
+      <p>Chame a assistência se, depois das verificações de carga, vidro, respiro e condensador, a temperatura não baixar em 1 a 2 horas, se houver gelo em bloco, ruído novo ou o compressor não parar de trabalhar. Informe o tipo de balcão, a temperatura atual e a normal, o horário em que percebeu e o produto exposto. A Santa Catarina Refrigeração faz <a href="/conserto-de-camara-fria/">conserto de refrigeração comercial</a> em Navegantes, Penha, Balneário Piçarras, Itajaí, Balneário Camboriú e região pelo WhatsApp (47) 99224-5172, com garantia de 90 dias nos serviços executados.</p>
+    `
+  },
+  {
+    slug: "geladeira-liga-e-desliga-toda-hora",
+    title: "Geladeira ligando e desligando toda hora: curto-ciclo, causas e riscos",
+    metaTitle: "Geladeira Liga e Desliga Toda Hora: Causas | SC Refrigeração",
+    metaDescription: "Geladeira liga e desliga em poucos minutos, sem parar direito? Entenda o curto-ciclo: termostato, ventilação do motor, condensador sujo e compressor — e o risco de queimar o motor se insistir. Atendimento em Navegantes e região.",
+    category: "Diagnóstico & Dicas",
+    datePublished: "2026-12-26",
+    dateModified: "2026-12-26",
+    readTime: "7 min de leitura",
+    author: "Equipe Técnica Santa Catarina Refrigeração",
+    excerpt: "Liga, trabalha poucos minutos, desliga, e logo liga de novo: esse curto-ciclo força o compressor a cada partida e pode queimar o motor. Veja as causas — das simples, como falta de respiro, às técnicas — e o que observar antes de chamar o técnico.",
+    takeaways: [
+      "O ciclo normal de uma geladeira tem pausas reais de descanso; partidas a cada poucos minutos, o dia todo, caracterizam o curto-ciclo e desgastam o compressor.",
+      "Falta de respiro ao redor do motor e condensador coberto de poeira fazem o protetor térmico desarmar o compressor por superaquecimento.",
+      "Termostato desregulado ou com defeito e relé de partida fraco também produzem liga e desliga repetido.",
+      "Se o motor desliga com estalo e demora a religar, desligue a geladeira da tomada: insistir pode transformar um reparo simples em troca de compressor."
+    ],
+    faqs: [
+      { question: "É normal a geladeira ligar e desligar várias vezes ao dia?", answer: "Ligar e desligar ao longo do dia é normal — o compressor trabalha em ciclos conforme a temperatura interna. O que não é normal é o ciclo ficar curto demais: ligar, trabalhar 2 ou 3 minutos, desligar e religar em seguida, repetindo isso sem parar. Esse curto-ciclo indica defeito ou instalação inadequada." },
+      { question: "Geladeira ligando e desligando pode queimar o motor?", answer: "Pode. Cada partida exige esforço máximo do compressor; partidas seguidas, sem tempo de equalizar a pressão e esfriar, superaquecem o motor e disparam o protetor térmico. Se a causa não for corrigida, o ciclo se repete até o compressor travar ou queimar — o conserto mais caro de uma geladeira." },
+      { question: "O que posso conferir antes de chamar o técnico?", answer: "Confira se há respiro ao redor da geladeira (afastada da parede, sem nada cobrindo a grade traseira ou o motor), se a tomada e a tensão estão firmes, se o termostato não está no mínimo ou no máximo sem necessidade e se a borracha da porta veda bem — porta que não veda faz o compressor trabalhar quase sem pausa." },
+      { question: "Vocês consertam geladeira que liga e desliga toda hora?", answer: "Sim. A Santa Catarina Refrigeração diagnostica o curto-ciclo — termostato, relé, protetor, ventilação e compressor — e conserta geladeiras em domicílio em Navegantes, Penha, Balneário Piçarras, Itajaí, Balneário Camboriú e região pelo WhatsApp (47) 99224-5172, com garantia de 90 dias nos serviços executados." }
+    ],
+    contentHtml: `
+      <p><img src="/images/blog/geladeira-liga-e-desliga-toda-hora.svg" alt="Técnico testando com multímetro o compressor de geladeira que liga e desliga toda hora — Santa Catarina Refrigeração, Navegantes SC" width="1200" height="675" loading="lazy" style="width:100%;height:auto;border-radius:16px" /></p>
+      <h2>Como é o ciclo normal — e quando vira curto-ciclo</h2>
+      <p>Toda geladeira trabalha em ciclos: o compressor liga, baixa a temperatura até o ponto ajustado, desliga e descansa enquanto o frio se mantém. Em dia quente e com a porta abrindo toda hora, os ciclos ficam mais longos e frequentes — isso é normal. O problema é o curto-ciclo: o motor liga, trabalha poucos minutos, desliga com um estalo e religa logo em seguida, o dia inteiro. Além do sintoma sonoro, a conta de luz sobe e a temperatura interna oscila, porque o sistema nunca estabiliza. É parente próximo do quadro de <a href="/blog/geladeira-fazendo-barulho-causas">geladeira fazendo barulho</a>, com o qual costuma aparecer junto.</p>
+      <h2>Causa simples 1: falta de respiro e condensador sujo</h2>
+      <p>É a primeira verificação. Geladeira encostada na parede, com a grade traseira coberta de poeira, gordura e teia, ou instalada em nicho sem ventilação, não dissipa o calor do motor. O compressor superaquece e o protetor térmico desarma — desliga — para salvá-lo; esfriou um pouco, religa, aquece de novo e o ciclo se repete. Afastar a geladeira da parede conforme o manual e limpar a grade e o condensador com ela desligada resolve os casos leves e é o mesmo cuidado que evita o quadro de <a href="/blog/freezer-nao-congela-alimentos">freezer que não congela os alimentos</a>.</p>
+      <h2>Causa simples 2: vedação da porta e termostato no extremo</h2>
+      <p>Borracha de porta que não veda deixa o ar frio escapar sem parar: o compressor trabalha quase continuamente e, combinado com outras causas, entra em ciclo anormal. Faça o teste da folha de papel no fechamento em vários pontos. Já o termostato ajustado no máximo em dia de calor extremo força trabalho contínuo; e termostato com defeito pode desligar o motor antes da hora e religar em seguida, produzindo o liga e desliga mesmo com a temperatura errada dentro do gabinete.</p>
+      <h2>Causa técnica 1: protetor térmico, relé e capacitor</h2>
+      <p>O trio de partida e proteção do compressor envelhece: relé de partida fraco faz o motor tentar partir várias vezes, capacitor cansado tira o torque da partida e protetor térmico sensibilizado desarma com pouco aquecimento. O sintoma típico é o estalo repetido a cada tentativa. São componentes de troca relativamente simples para o técnico, que os testa com instrumento — e cuja troca no tempo certo salva o compressor, como explicamos em <a href="/blog/quando-chamar-assistencia-tecnica-refrigeracao">quando chamar a assistência técnica</a>.</p>
+      <h2>Causa técnica 2: compressor cansado e carga de gás</h2>
+      <p>Compressor com desgaste interno trabalha com rendimento baixo e corrente alta: superaquece, desarma no protetor e religa, sem nunca entregar o frio. Excesso ou falta de gás após um reparo mal executado também desorganiza o ciclo. Nesses casos, o diagnóstico com manômetro e alicate amperímetro separa o que é componente barato do que é o próprio motor — e define se o conserto compensa, com transparência, antes de qualquer troca.</p>
+      <h2>O que fazer agora</h2>
+      <p>Garanta o respiro, limpe a grade traseira com a geladeira desligada, confira a vedação e o ajuste do termostato e observe por algumas horas. Se o curto-ciclo continuar — principalmente com estalos, motor muito quente ou a parte de baixo perdendo frio — desligue da tomada para preservar o compressor e chame a assistência informando a marca, o tempo de cada ciclo e os ruídos. A Santa Catarina Refrigeração faz <a href="/conserto-de-geladeira">conserto de geladeira</a> em domicílio em Navegantes, Penha, Balneário Piçarras, Itajaí, Balneário Camboriú e região pelo WhatsApp (47) 99224-5172, com garantia de 90 dias nos serviços executados.</p>
+    `
+  },
+  {
     slug: "camara-fria-temperatura-alta",
     title: "Câmara fria com temperatura alta: o que fazer na hora no mercado ou restaurante",
     metaTitle: "Câmara Fria com Temperatura Alta: O Que Fazer | SC Refrigeração",
