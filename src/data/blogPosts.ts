@@ -16,6 +16,84 @@ export interface BlogPost {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: "expositor-de-bebidas-nao-gela",
+    title: "Expositor de bebidas não gela: causas em mercados, bares e conveniências",
+    metaTitle: "Expositor de Bebidas Não Gela: Causas e Conserto | SC Refrigeração",
+    metaDescription: "Expositor de bebidas da conveniência, do bar ou do mercado não está gelando? Veja as causas mais comuns — porta e vedação, condensador sujo, ventilador parado e gás baixo — e quando chamar assistência em Navegantes e região.",
+    category: "Refrigeração Comercial",
+    datePublished: "2026-12-29",
+    dateModified: "2026-12-29",
+    readTime: "7 min de leitura",
+    author: "Equipe Técnica Santa Catarina Refrigeração",
+    excerpt: "Bebida morna no expositor é venda perdida na hora: o cliente pega, sente a temperatura e devolve na prateleira. Este guia separa o que a equipe confere em minutos do que é defeito técnico, na ordem certa de diagnóstico.",
+    takeaways: [
+      "Confirme a temperatura real com um segundo termômetro entre as garrafas: parte dos casos é sensor fora do lugar ou leitura errada do display.",
+      "Porta de vidro que não fecha por completo e borracha de vedação gasta deixam o frio escapar o dia inteiro no expositor.",
+      "Condensador sujo de poeira é a causa técnica mais comum em expositores de conveniência e bar — o equipamento perde força aos poucos.",
+      "Não desligue e religue o expositor repetidamente para 'forçar': isso sobrecarrega o compressor e pode transformar um reparo simples em troca de motor."
+    ],
+    faqs: [
+      { question: "Qual é a temperatura certa do expositor de bebidas?", answer: "Expositores de bebidas trabalham em geral entre 2 °C e 8 °C, conforme a bebida e o modelo do equipamento. O termômetro deve ficar entre os produtos, e não encostado na saída de ar frio, para a leitura representar a temperatura real das garrafas e latas." },
+      { question: "Expositor de bebidas não gela: o que conferir primeiro?", answer: "Confira se a porta de vidro fecha por completo e se a borracha veda em todo o contorno, se as bebidas não estão bloqueando as saídas de ar internas, se a grade do condensador não está coberta de poeira ou caixas e se o equipamento tem respiro ao redor, sem ficar encostado na parede." },
+      { question: "Limpar o condensador resolve expositor que gela pouco?", answer: "Em muitos casos, sim: o condensador coberto de poeira não dissipa o calor e o sistema perde rendimento, principalmente nos dias quentes. A limpeza deve ser feita com o equipamento desligado e sem molhar partes elétricas; se a temperatura não normalizar depois, a causa é outra e precisa de técnico." },
+      { question: "Vocês consertam expositor de bebidas comercial?", answer: "Sim. A Santa Catarina Refrigeração faz conserto e manutenção de expositor de bebidas e expositor refrigerado em Navegantes, Penha, Balneário Piçarras, Itajaí, Balneário Camboriú e região pelo WhatsApp (47) 99224-5172, com garantia de 90 dias nos serviços executados." }
+    ],
+    contentHtml: `
+      <p><img src="/images/blog/expositor-de-bebidas-nao-gela.svg" alt="Técnico medindo com termômetro digital a temperatura de expositor de bebidas de conveniência que não gela — Santa Catarina Refrigeração, Navegantes SC" width="1200" height="675" loading="lazy" style="width:100%;height:auto;border-radius:16px" /></p>
+      <h2>Primeiro passo: confirme a temperatura de verdade</h2>
+      <p>Antes de mexer no equipamento, confirme a leitura. Display marcando frio não garante bebida gelada: sensor solto ou encostado na saída de ar marca menos do que a temperatura real dos produtos. Deixe um segundo termômetro alguns minutos entre as garrafas do meio da prateleira e compare. Anote o valor e o horário — essa informação orienta o técnico e ajuda a decidir se as bebidas ainda podem ser vendidas. O raciocínio é o mesmo do guia de <a href="/blog/balcao-frigorifico-nao-gela">balcão frigorífico que não gela</a>.</p>
+      <h2>Causa operacional 1: porta, vedação e reposição quente</h2>
+      <p>O expositor de bebidas abre dezenas de vezes por dia. Porta que não fecha por completo por dobradiça cansada, borracha de vedação rasgada ou garrafas travando o fechamento deixam o frio escapar sem parar. Some-se a reposição feita com bebida quente, em grande volume, bem na hora de pico: o equipamento leva horas para recuperar a temperatura e parece 'fraco', quando na verdade foi sobrecarregado. Faça o teste da folha de papel na vedação em vários pontos e reponha em volumes menores ao longo do dia.</p>
+      <h2>Causa operacional 2: circulação de ar bloqueada e condensador sufocado</h2>
+      <p>Dentro do expositor, o ar frio precisa circular: prateleiras lotadas até encostar no fundo e nas saídas de ar quebram essa circulação e criam pontos quentes. Fora, o quadro se repete — expositor encostado na parede, com caixas e engradados cobrindo a grade inferior, trabalha sufocado. Afastar obstáculos, garantir respiro ao redor do motor e incluir a limpeza do condensador na rotina evitam a maioria das perdas graduais de rendimento, parte da <a href="/blog/manutencao-preventiva-camara-fria">manutenção preventiva</a> que recomendamos para todo o frio comercial.</p>
+      <h2>Causa técnica 1: ventilador parado e evaporador com gelo</h2>
+      <p>Ventilador interno parado faz o expositor gelar só perto da serpentina e deixar as bebidas da frente mornas; ventilador do condensador parado faz a temperatura subir em todo o equipamento. Já o evaporador coberto de gelo — por falha do degelo ou infiltração de ar úmido pela vedação — isola a troca de calor. Gelo visível em bloco atrás das prateleiras é sinal de causa técnica, como detalhamos em <a href="/blog/problemas-comuns-refrigeracao-comercial">problemas comuns em refrigeração comercial</a>.</p>
+      <h2>Causa técnica 2: gás baixo, compressor cansado e controlador</h2>
+      <p>Vazamento lento de gás refrigerante faz o expositor perder força semana após semana, até não vencer o calor do dia. Compressor com rendimento baixo, capacitor fraco e controlador eletrônico desregulado completam o quadro. Esses itens se confirmam com instrumentos — pressão do sistema e corrente do compressor — e não por tentativa: trocar peça no escuro costuma sair mais caro que o diagnóstico certo.</p>
+      <h2>Quando chamar a assistência e o que informar</h2>
+      <p>Chame a assistência se, depois das verificações de porta, vedação, circulação e condensador, a temperatura não baixar em 1 a 2 horas, se houver gelo em bloco, ruído novo ou o compressor trabalhando sem parar. Informe o tipo de expositor, a temperatura atual e a normal e o horário em que percebeu. A Santa Catarina Refrigeração faz <a href="/conserto-de-camara-fria/">conserto de refrigeração comercial</a> em Navegantes, Penha, Balneário Piçarras, Itajaí, Balneário Camboriú e região pelo WhatsApp (47) 99224-5172, com garantia de 90 dias nos serviços executados.</p>
+    `
+  },
+  {
+    slug: "geladeira-motor-muito-quente",
+    title: "Motor da geladeira muito quente: quando é normal e quando é defeito",
+    metaTitle: "Motor da Geladeira Muito Quente: Causas e Riscos | SC Refrigeração",
+    metaDescription: "O motor (compressor) da sua geladeira está esquentando demais? Entenda até onde o calor é normal, as causas do superaquecimento — condensador sujo, falta de respiro e compressor cansado — e o risco de queimar o motor. Atendimento em Navegantes e região.",
+    category: "Diagnóstico & Dicas",
+    datePublished: "2026-12-29",
+    dateModified: "2026-12-29",
+    readTime: "7 min de leitura",
+    author: "Equipe Técnica Santa Catarina Refrigeração",
+    excerpt: "Compressor trabalha quente por natureza — mas tem um limite. Quando o motor esquenta a ponto de desarmar o protetor térmico, a geladeira entra em liga e desliga e o risco é queimar o compressor. Veja como separar o calor normal do superaquecimento.",
+    takeaways: [
+      "É normal o compressor ficar morno a quente ao toque durante o trabalho; o sinal de alerta é ele desarmar, desligar com estalo e a geladeira perder frio.",
+      "Condensador e grade traseira cobertos de poeira e gordura são a causa mais comum de superaquecimento — o calor não tem para onde sair.",
+      "Falta de respiro ao redor da geladeira e porta que não veda fazem o motor trabalhar sem descanso e aquecer além do normal.",
+      "Se o motor está quente a ponto de não conseguir manter a mão sobre ele e a geladeira desliga sozinha, desligue da tomada e chame a assistência: insistir pode queimar o compressor."
+    ],
+    faqs: [
+      { question: "É normal o motor da geladeira esquentar?", answer: "Sim, até certo ponto. O compressor comprime o gás refrigerante e esse trabalho gera calor: a carcaça do motor fica morna a quente durante o funcionamento, e as laterais de muitos modelos também aquecem porque é por ali que o calor sai. O que não é normal é o aquecimento vir acompanhado de desligamentos, estalos do protetor térmico e perda de frio." },
+      { question: "Motor da geladeira muito quente pode queimar?", answer: "Pode. O compressor tem um protetor térmico que o desliga quando a temperatura passa do limite, justamente para não queimar. Se a causa do superaquecimento continua — condensador sujo, falta de ventilação ou desgaste interno — o ciclo de aquecer e desarmar se repete até o motor travar ou queimar, o conserto mais caro de uma geladeira." },
+      { question: "O que posso conferir antes de chamar o técnico?", answer: "Confira se há respiro ao redor da geladeira (afastada da parede, sem nada cobrindo a grade traseira ou o motor), limpe a poeira da grade e do condensador com ela desligada, veja se a borracha da porta veda bem e se o termostato não está no máximo sem necessidade. Se mesmo assim o motor continuar superaquecendo, a causa é técnica." },
+      { question: "Vocês consertam geladeira com motor esquentando demais?", answer: "Sim. A Santa Catarina Refrigeração diagnostica o superaquecimento — ventilação, condensador, protetor, relé e compressor — e conserta geladeiras em domicílio em Navegantes, Penha, Balneário Piçarras, Itajaí, Balneário Camboriú e região pelo WhatsApp (47) 99224-5172, com garantia de 90 dias nos serviços executados." }
+    ],
+    contentHtml: `
+      <p><img src="/images/blog/geladeira-motor-muito-quente.svg" alt="Técnico medindo com termômetro infravermelho a temperatura do compressor de geladeira com motor muito quente — Santa Catarina Refrigeração, Navegantes SC" width="1200" height="675" loading="lazy" style="width:100%;height:auto;border-radius:16px" /></p>
+      <h2>Até onde o calor do compressor é normal</h2>
+      <p>O compressor é o motor da geladeira: ele comprime o gás e faz o frio circular, e esse trabalho gera calor. Por isso a carcaça do motor fica morna a quente enquanto ele trabalha, e em muitos modelos as laterais do gabinete também aquecem — é o caminho de saída do calor do sistema. O sinal de alerta não é o calor em si, e sim o conjunto: motor quente demais, desligando com estalo, demorando a religar e a geladeira perdendo frio. Esse quadro costuma aparecer junto do <a href="/blog/geladeira-liga-e-desliga-toda-hora">liga e desliga toda hora (curto-ciclo)</a>.</p>
+      <h2>Causa simples 1: condensador e grade traseira sujos</h2>
+      <p>É a primeira verificação. A grade traseira e o condensador são o 'radiador' da geladeira: cobertos de poeira, gordura de cozinha e teia, eles não dissipam o calor, que volta para o compressor. O motor trabalha cada vez mais quente até o protetor térmico desarmar. Limpar a grade e o condensador com a geladeira desligada, com pincel ou aspirador, resolve os casos leves e é o mesmo cuidado que evita o quadro de <a href="/blog/freezer-nao-congela-alimentos">freezer que não congela os alimentos</a>.</p>
+      <h2>Causa simples 2: falta de respiro e porta que não veda</h2>
+      <p>Geladeira encostada na parede ou encaixada em nicho sem ventilação prende o ar quente ao redor do motor. E borracha de porta que não veda faz o compressor trabalhar quase sem pausa para compensar o frio que escapa — sem descanso, a temperatura do motor sobe. Faça o teste da folha de papel no fechamento da porta em vários pontos, garanta o afastamento da parede indicado no manual e confira se o termostato não está no máximo sem necessidade.</p>
+      <h2>Causa técnica 1: protetor térmico, relé e ventilador</h2>
+      <p>Protetor térmico sensibilizado desarma com pouco aquecimento e relé de partida fraco faz o motor forçar a partida várias vezes, aquecendo a cada tentativa. Nos modelos com ventilador junto ao compressor, o ventilador parado deixa o motor sem refrigeração forçada e a temperatura dispara. São componentes que o técnico testa com instrumento — e cuja troca no tempo certo salva o compressor, como explicamos em <a href="/blog/quando-chamar-assistencia-tecnica-refrigeracao">quando chamar a assistência técnica</a>.</p>
+      <h2>Causa técnica 2: compressor cansado e carga de gás errada</h2>
+      <p>Compressor com desgaste interno trabalha com corrente alta e rendimento baixo: aquece, desarma no protetor e religa, sem nunca entregar o frio. Excesso de gás após um reparo mal executado produz efeito parecido, porque o motor trabalha contra pressão maior que a projetada. Nesses casos, o diagnóstico com manômetro e alicate amperímetro separa o que é componente barato do que é o próprio motor — e define se o conserto compensa, com transparência, antes de qualquer troca.</p>
+      <h2>O que fazer agora</h2>
+      <p>Garanta o respiro, limpe a grade traseira e o condensador com a geladeira desligada, confira a vedação e o ajuste do termostato e observe por algumas horas. Se o motor continuar superaquecendo — principalmente com estalos, desligamentos sozinho ou perda de frio na parte de baixo — desligue da tomada para preservar o compressor e chame a assistência informando a marca e os sintomas. A Santa Catarina Refrigeração faz <a href="/conserto-de-geladeira">conserto de geladeira</a> em domicílio em Navegantes, Penha, Balneário Piçarras, Itajaí, Balneário Camboriú e região pelo WhatsApp (47) 99224-5172, com garantia de 90 dias nos serviços executados.</p>
+    `
+  },
+  {
     slug: "balcao-frigorifico-nao-gela",
     title: "Balcão frigorífico não gela: causas em açougues, mercados e padarias",
     metaTitle: "Balcão Frigorífico Não Gela: Causas e Conserto | SC Refrigeração",
