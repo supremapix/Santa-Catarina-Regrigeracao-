@@ -16,6 +16,84 @@ export interface BlogPost {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: "cervejeira-congelando-bebidas",
+    title: "Cervejeira congelando as bebidas: causas e como regular sem perder produto",
+    metaTitle: "Cervejeira Congelando as Bebidas: Causas e Ajuste | SC Refrigeração",
+    metaDescription: "A cervejeira do bar, do mercado ou da conveniência está congelando as garrafas e estourando latas? Veja as causas — controlador desregulado, sensor fora do lugar, compressor sem pausa — e o que fazer antes de perder mais produto em Navegantes e região.",
+    category: "Refrigeração Comercial",
+    datePublished: "2026-12-31",
+    dateModified: "2026-12-31",
+    readTime: "7 min de leitura",
+    author: "Equipe Técnica Santa Catarina Refrigeração",
+    excerpt: "Cervejeira boa demais também é problema: garrafa estourada, lata congelada e cliente reclamando. Na maioria das vezes é ajuste ou sensor — mas insistir com o equipamento congelando pode queimar o compressor. Veja a ordem certa de diagnóstico.",
+    takeaways: [
+      "Anote a temperatura real com um termômetro entre as garrafas: o display pode marcar certo enquanto o interior está bem abaixo do ponto de congelamento.",
+      "Sensor de temperatura fora do lugar ou encostado na serpentina faz o controlador 'achar' que está quente e mandar o compressor trabalhar sem pausa.",
+      "Tire as garrafas encostadas no fundo e nas saídas de ar: o ar sai abaixo de zero e congela primeiro o que está no caminho dele.",
+      "Garrafa ou lata já congelada não deve ir para o cliente e pode estourar ao descongelar; separe o produto atingido e não force a porta se ela estiver travada pelo gelo."
+    ],
+    faqs: [
+      { question: "Qual é a temperatura certa da cervejeira?", answer: "Cervejeiras trabalham em geral entre -6 °C e 0 °C, conforme o modelo e a bebida — cerveja costuma ser servida bem gelada, mas abaixo do ponto certo ela congela dentro da garrafa e da lata. O valor exato de ajuste está no manual do equipamento; o importante é medir a temperatura real entre os produtos, e não confiar só no display." },
+      { question: "Por que a cervejeira congela só as garrafas do fundo?", answer: "Porque o ar frio sai por ali bem abaixo de zero e perde força ao circular. Garrafas encostadas no fundo ou bloqueando as saídas de ar ficam no caminho direto desse ar e congelam primeiro, enquanto as da frente ficam no ponto. Reorganizar a carga, sem encostar no fundo e sem lotar as prateleiras, costuma resolver esse caso." },
+      { question: "Cerveja que congelou na garrafa pode ser vendida depois de descongelar?", answer: "Não é o recomendado. O congelamento altera sabor e gás da cerveja, pode trincar a garrafa e estourar a lata, e o produto descongelado perde qualidade. O prejuízo de separar as unidades atingidas é menor do que o de servir bebida ruim ou ter uma garrafa estourando na mão do cliente." },
+      { question: "Vocês consertam cervejeira que está congelando tudo?", answer: "Sim. A Santa Catarina Refrigeração regula e conserta cervejeiras e refrigeração comercial em Navegantes, Penha, Balneário Piçarras, Itajaí, Balneário Camboriú e região pelo WhatsApp (47) 99224-5172, com garantia de 90 dias nos serviços executados." }
+    ],
+    contentHtml: `
+      <p><img src="/images/blog/cervejeira-congelando-bebidas.svg" alt="Técnico conferindo o controlador digital de cervejeira comercial com garrafas congeladas e cobertas de gelo em bar — Santa Catarina Refrigeração, Navegantes SC" width="1200" height="675" loading="lazy" style="width:100%;height:auto;border-radius:16px" /></p>
+      <h2>Primeiro passo: meça a temperatura real, não a do display</h2>
+      <p>O display mostra a leitura do sensor — e se o sensor está fora do lugar, a leitura mente. Deixe um termômetro alguns minutos entre as garrafas do meio da prateleira e compare com o que o painel indica. Anote os dois valores e desde quando as bebidas começaram a congelar. É o oposto do quadro da <a href="/blog/cervejeira-nao-gela-o-que-fazer">cervejeira que não gela</a>, mas o método de diagnóstico é o mesmo: medir antes de mexer.</p>
+      <h2>Causa de ajuste 1: controlador desregulado ou no modo errado</h2>
+      <p>É a causa mais comum. Alguém baixa o ajuste para 'gelar mais rápido' na hora do movimento e esquece de voltar, ou o controlador entra em modo de congelamento após queda de energia. Confira o setpoint no manual do modelo e volte ao valor recomendado para bebidas. Depois do ajuste, aguarde algumas horas e meça de novo entre as garrafas: cervejeira cheia demora a estabilizar, e ficar mudando o ajuste a cada meia hora impede o equipamento de se regular.</p>
+      <h2>Causa de ajuste 2: carga encostada no fundo e saídas de ar bloqueadas</h2>
+      <p>O ar que sai do evaporador está bem abaixo de zero. Garrafa encostada no fundo ou prateleira lotada bloqueando as saídas recebe esse ar direto e congela, mesmo com o ajuste correto. Reorganize a carga deixando espaço no fundo e nas laterais internas, sem empilhar garrafas sobre as saídas de ar. A mesma circulação que falta aqui é a que sobra no problema do <a href="/blog/expositor-de-bebidas-nao-gela">expositor de bebidas que não gela</a>: frio comercial é, antes de tudo, ar circulando do jeito certo.</p>
+      <h2>Causa técnica 1: sensor fora do lugar e controlador com defeito</h2>
+      <p>Sensor solto, fora do suporte ou encostado na serpentina lê a temperatura errada e manda o compressor trabalhar sem parar — a cervejeira congela tudo e a conta de luz sobe junto. Controlador eletrônico com relé colado produz o mesmo efeito: o compressor não desliga nem quando atinge o ponto. Os dois casos se confirmam com teste do sensor e do controlador, sem trocar peça por tentativa.</p>
+      <h2>Causa técnica 2: compressor sem pausa e gelo no evaporador</h2>
+      <p>Compressor que nunca desarma, além de congelar o produto, trabalha forçado e pode travar — o conserto mais caro do equipamento. Gelo acumulado no evaporador por falha de degelo também distorce a leitura do sensor e mantém o ciclo errado. Se a cervejeira congela mesmo com o ajuste no ponto recomendado e a carga organizada, a causa é técnica e insistir só aumenta o prejuízo, como explicamos em <a href="/blog/problemas-comuns-refrigeracao-comercial">problemas comuns em refrigeração comercial</a>.</p>
+      <h2>O que fazer agora e o que informar à assistência</h2>
+      <p>Volte o ajuste ao recomendado, reorganize a carga longe do fundo e das saídas de ar, separe as unidades já congeladas e meça a temperatura real após algumas horas. Se continuar congelando, chame a assistência informando a marca e o modelo da cervejeira, a temperatura medida e o valor do display. A Santa Catarina Refrigeração faz <a href="/conserto-de-camara-fria/">conserto de refrigeração comercial</a> em Navegantes, Penha, Balneário Piçarras, Itajaí, Balneário Camboriú e região pelo WhatsApp (47) 99224-5172, com garantia de 90 dias nos serviços executados.</p>
+    `
+  },
+  {
+    slug: "maquina-de-lavar-nao-centrifuga",
+    title: "Máquina de lavar não centrifuga: causas, do filtro entupido ao motor",
+    metaTitle: "Máquina de Lavar Não Centrifuga: Causas e Conserto | SC Refrigeração",
+    metaDescription: "A máquina de lavar enche, lava e drena, mas não centrifuga — ou nem drena e a roupa sai encharcada? Veja as causas mais comuns, do filtro da bomba entupido à trava da tampa, e quando chamar assistência em Navegantes e região.",
+    category: "Lavanderia",
+    datePublished: "2026-12-31",
+    dateModified: "2026-12-31",
+    readTime: "7 min de leitura",
+    author: "Equipe Técnica Santa Catarina Refrigeração",
+    excerpt: "Roupa encharcada no fim do ciclo quase sempre tem explicação simples: a máquina só centrifuga depois de drenar toda a água, e qualquer bloqueio nesse caminho cancela a centrifugação. Veja a ordem certa de verificação, do filtro ao motor.",
+    takeaways: [
+      "A máquina só entra em centrifugação depois de drenar: filtro da bomba entupido com moedas, fiapos e botões é a causa mais comum de roupa encharcada.",
+      "Carga desbalanceada ou excesso de roupa pesada (tapete, edredom) faz a placa cancelar a centrifugação para proteger o conjunto.",
+      "Trava da tampa ou da porta com defeito impede a centrifugação por segurança, mesmo com a lavagem normal.",
+      "Não force ciclos repetidos de centrifugação com água no cesto: a bomba e o motor trabalham sobrecarregados e um reparo simples pode virar troca de componente."
+    ],
+    faqs: [
+      { question: "Por que a máquina de lavar não centrifuga e a roupa sai molhada?", answer: "Na maioria dos casos, porque ela não conseguiu drenar toda a água antes: filtro da bomba entupido, mangueira de saída dobrada ou bomba de drenagem fraca. Sem drenar, a placa eletrônica cancela a centrifugação por segurança. Carga desbalanceada, trava da tampa com defeito e excesso de espuma produzem o mesmo sintoma." },
+      { question: "Posso limpar o filtro da bomba de drenagem sozinho?", answer: "Nos modelos com filtro frontal acessível, sim: desligue a máquina da tomada, coloque uma bacia baixa e uma toalha embaixo, abra a portinhola e desrosqueie o filtro devagar, porque sai a água restante do cesto. Retire moedas, fiapos e objetos, lave o filtro e rosqueie de volta até o fim. Se o seu modelo não tem filtro acessível, a limpeza é interna e precisa de técnico." },
+      { question: "Máquina que centrifuga às vezes e outras não: o que pode ser?", answer: "Intermitência costuma indicar carga desbalanceando em ciclos específicos (peças pesadas de um lado só), trava da tampa/porta com contato falhando ou bomba de drenagem no fim da vida, que drena devagar e às vezes não termina a tempo. Anote em quais programas e com que tipo de roupa acontece — esse padrão orienta o diagnóstico." },
+      { question: "Vocês consertam máquina de lavar que não centrifuga?", answer: "Sim. A Santa Catarina Refrigeração conserta máquinas de lavar e lava e seca em domicílio em Navegantes, Penha, Balneário Piçarras, Itajaí, Balneário Camboriú e região pelo WhatsApp (47) 99224-5172, com garantia de 90 dias nos serviços executados." }
+    ],
+    contentHtml: `
+      <p><img src="/images/blog/maquina-de-lavar-nao-centrifuga.svg" alt="Técnico limpando o filtro da bomba de drenagem de máquina de lavar frontal com roupas molhadas no cesto — Santa Catarina Refrigeração, Navegantes SC" width="1200" height="675" loading="lazy" style="width:100%;height:auto;border-radius:16px" /></p>
+      <h2>A regra que explica quase tudo: sem drenar, não centrifuga</h2>
+      <p>A centrifugação é a etapa final e a mais exigente do ciclo. Por segurança, a máquina só gira o cesto em alta rotação depois de esvaziar a água — girar com água dentro forçaria motor, correia e rolamentos. Por isso, quando a roupa sai encharcada, a investigação começa pela drenagem, e não pelo motor. É o mesmo raciocínio do guia de <a href="/blog/lava-e-seca-vazando-agua-causas">lava e seca vazando água</a>: seguir a água conta a história do defeito.</p>
+      <h2>Causa simples 1: filtro da bomba entupido e mangueira dobrada</h2>
+      <p>Moedas, grampos, botões e fiapos acumulam no filtro da bomba de drenagem até a água sair devagar demais — ou nem sair. Mangueira de saída dobrada atrás da máquina, esmagada ou com a ponta mergulhada na água do ralo produz o mesmo bloqueio. Limpar o filtro (nos modelos com acesso frontal) e desdobrar a mangueira resolve a maior parte dos casos e faz parte da manutenção que evita também os <a href="/blog/codigos-de-erro-lava-e-seca-lg-samsung">códigos de erro de drenagem em lava e seca</a>.</p>
+      <h2>Causa simples 2: carga desbalanceada e excesso de espuma</h2>
+      <p>Uma peça pesada e encharcada — tapete, edredom, tênis — grudada de um lado só faz o cesto bater ao tentar centrifugar; o sensor cancela a etapa e tenta redistribuir a carga, às vezes sem sucesso. Sabão em excesso cria espuma que a bomba não vence e também atrasa a drenagem. Redistribua as peças, retire o item pesado para centrifugar separado e use a dose de sabão indicada pelo fabricante.</p>
+      <h2>Causa técnica 1: bomba de drenagem fraca e trava da tampa</h2>
+      <p>Bomba de drenagem no fim da vida faz barulho, drena devagar e falha de forma intermitente, até parar de vez. Já a trava da tampa (ou da porta, nos modelos frontais) é um interruptor de segurança: com o contato gasto, a máquina lava normalmente, mas nunca recebe a confirmação para centrifugar. São testes rápidos com instrumento, que separam componente barato de defeito maior.</p>
+      <h2>Causa técnica 2: motor, correia, capacitor e placa</h2>
+      <p>Correia gasta ou arrebentada, capacitor fraco e motor com defeito fazem o cesto não ganhar rotação mesmo com o cesto vazio de água; placa eletrônica com saída queimada nem comanda a centrifugação. Nesses casos a máquina costuma dar outros sinais — cheiro de queimado, ruído diferente ou código de erro no painel. O diagnóstico certo evita trocar a placa quando o problema era só a bomba, como orientamos em <a href="/blog/quando-chamar-assistencia-tecnica-refrigeracao">quando chamar a assistência técnica</a>.</p>
+      <h2>O que fazer agora</h2>
+      <p>Confira o filtro da bomba e a mangueira de saída, redistribua a carga e rode um ciclo curto de drenagem/centrifugação para testar. Se a máquina continuar sem centrifugar — principalmente com água parada no cesto, código de erro ou ruído novo — desligue da tomada e chame a assistência informando marca, modelo e em que etapa o ciclo para. A Santa Catarina Refrigeração atende em domicílio em Navegantes, Penha, Balneário Piçarras, Itajaí, Balneário Camboriú e região pelo WhatsApp (47) 99224-5172, com garantia de 90 dias nos serviços executados. Para o sintoma irmão, veja também <a href="/blog/lava-e-seca-nao-seca-causas">lava e seca que não seca: causas</a>.</p>
+    `
+  },
+  {
     slug: "expositor-de-bebidas-nao-gela",
     title: "Expositor de bebidas não gela: causas em mercados, bares e conveniências",
     metaTitle: "Expositor de Bebidas Não Gela: Causas e Conserto | SC Refrigeração",
